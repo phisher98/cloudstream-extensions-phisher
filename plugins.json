@@ -521,14 +521,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Comix.cs3",
         "status": 1,
-        "version": 8,
+        "version": 9,
         "name": "Comix",
         "internalName": "Comix",
         "authors": [
             "phisher98"
         ],
         "description": "Comix \u2014 Read Manga, Manhwa, and Comics directly in CloudStream with custom reader.",
-        "fileSize": 187080,
+        "fileSize": 187256,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -537,7 +537,7 @@
         ],
         "iconUrl": "https://comix.to/assets/uploads/35595e3de3c99889c1bd2c56f3e3714fc0c457.png",
         "apiVersion": 1,
-        "fileHash": "sha256-abaa76f9878e6ff6e62985597cfd32c08217de2daf32234e864965dc8088c8b0"
+        "fileHash": "sha256-4022ac7f68a0d2062d906271930ccb7d6ff2cf80cbf9e8922b2a5a1558df1c42"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
@@ -965,6 +965,29 @@
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/KAA.png",
         "apiVersion": 1,
         "fileHash": "sha256-a3c649b49fb79122d8efd080745d384ee36920bb846aa2504e29bb1850dd9cb6"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Kimera",
+        "internalName": "Kimera",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Kimera (kimeraweb.com) - Movies, Series, Anime, Dramas, Donghua in Spanish (Latino)",
+        "fileSize": 143578,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "mx",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kimeraweb.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-e2fd488657da8529134b99b945a470f8724eff79fdd2c8c9a64c7ff7518516b8"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
