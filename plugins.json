@@ -373,14 +373,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
         "status": 1,
-        "version": 24,
+        "version": 26,
         "name": "Aniworld",
         "internalName": "Aniworld",
         "authors": [
             "Phisher98,Hexated"
         ],
-        "description": "Include: Serienstream (Login Required under Extension Settings)",
-        "fileSize": 195824,
+        "description": "Include: Aniworld & Serienstream (optional login under Extension Settings)",
+        "fileSize": 240175,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "de",
         "tvTypes": [
@@ -390,7 +390,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=aniworld.to&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-a9745bfcc021ce803d892fee196ea812408f66e3ad6226d3ef5ed58da8077d9a"
+        "fileHash": "sha256-ed8c818ae965ada2426513e27d589b269dc87f1221836eb2ed7d657d2d376575"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
