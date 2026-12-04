@@ -1664,14 +1664,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "TamilMV",
         "internalName": "TamilMV",
         "authors": [
             "Phisher98"
         ],
         "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies (direct stream / magnet / torrent)",
-        "fileSize": 192814,
+        "fileSize": 195800,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "ta",
         "tvTypes": [
@@ -1679,7 +1679,7 @@
         ],
         "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ebe07f0bd0d9e6a802ab1672c2944bcedd94603fb1772d746aab11c9345b3f24"
+        "fileHash": "sha256-f15321bb962bdcbd5b4ed78f92a0718a78765b63d50b15558cf59977699f1072"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
