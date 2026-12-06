@@ -9,7 +9,7 @@
             "Phisher98"
         ],
         "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-        "fileSize": 132029,
+        "fileSize": 132177,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -19,7 +19,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-375277ef0c3c2f1c189cb23b9ed3ed9e8035e0e21310c6b2d54cea95916e0a99"
+        "fileHash": "sha256-30050e7a551bad3060b08de295045c79e1d286b266c01b25a9f57830d599b365"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
@@ -31,7 +31,7 @@
             "Hexated,Phisher98"
         ],
         "description": "AllManga/Mkissa Source",
-        "fileSize": 277745,
+        "fileSize": 277886,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -41,7 +41,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Allanime.png",
         "apiVersion": 1,
-        "fileHash": "sha256-8fb49639b63353a386d5cc1208a60dd90245c5df469582f2373f3ac582dd8b53"
+        "fileHash": "sha256-b9f6433697c661194aeac6bb6f1840a9d0181db30395dc2c56db9f929ab83193"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3",
@@ -52,7 +52,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 106992,
+        "fileSize": 107106,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -62,7 +62,7 @@
         ],
         "iconUrl": "https://a.favicon.im/anikage.cc?larger=true",
         "apiVersion": 1,
-        "fileHash": "sha256-7672a2d4cab6f1630a25e414e92d2731dfedbb7161329803133625e686ac1069"
+        "fileHash": "sha256-469381551029e3c43a1a94841295cc543fe0f1fb96814123f0a514ab915fd1fb"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniKoto.cs3",
@@ -74,7 +74,7 @@
             "phisher98"
         ],
         "description": "AniKoto",
-        "fileSize": 127736,
+        "fileSize": 127822,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -83,7 +83,7 @@
         ],
         "iconUrl": "https://anikototv.bz/AnikotoTheme/assets/images/favicon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-6da476768512cd27db34d908442bc0262d293f4de2a9ff5a708dba88719a65d6"
+        "fileHash": "sha256-a7a1776ff3522175d9a7cf378464152166e799c8001ed8c93b4efb32b4d75205"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
@@ -95,7 +95,7 @@
             "Phisher98"
         ],
         "description": "Anilight Anime Provider",
-        "fileSize": 141326,
+        "fileSize": 141434,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -105,7 +105,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/anilight.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b0652341cb8ca85c7840f918de0dda41bdd56f77c05fa34feff4b8cdd95d1622"
+        "fileHash": "sha256-4ffa8ebb0ec6313dea0092057a407c14b9fa199cedd9abde5cf9d75a6d33e049"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animeav1.cs3",
@@ -117,7 +117,7 @@
             "Phisher98"
         ],
         "description": "(Mexican) Anime Extension",
-        "fileSize": 162226,
+        "fileSize": 162397,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "mx",
         "tvTypes": [
@@ -127,7 +127,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animeav1.png",
         "apiVersion": 1,
-        "fileHash": "sha256-6eee62cb4e55ea3be8836fb24deb0a5e87d822797c3b83775f5cd6ed2f36a338"
+        "fileHash": "sha256-972252da1e0d772b7af7242114beff81577c1c985740d16044bba0ede0991d3c"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeCloud.cs3",
@@ -139,7 +139,7 @@
             "Phisher98"
         ],
         "description": "German (Lang) Anime",
-        "fileSize": 111490,
+        "fileSize": 111606,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "de",
         "tvTypes": [
@@ -147,7 +147,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AnimeCloud.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-b20a8a1924d2dd4b44dd4c7edbe003d5a1181d693a996af77476abf57c0b3430"
+        "fileHash": "sha256-786cc651273c97a7abd54ef46646f217944893b28e4f0af8c979745504b30b34"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
@@ -159,7 +159,7 @@
             "Phisher98"
         ],
         "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
-        "fileSize": 209979,
+        "fileSize": 210115,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -169,7 +169,7 @@
         ],
         "iconUrl": "https://animedekho.tv/wp-content/uploads/2026/10/AnimeDekho-Logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e3e060b2d9f6eb63109b9ab96ccda36eb1a71658ae1197c34b668623550764d0"
+        "fileHash": "sha256-8d83137b9859e7bb97c5756e1c3a0901ce683e2d48b9977e352ca3420536bf80"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
@@ -181,7 +181,7 @@
             "Phisher98"
         ],
         "description": "Anime in Multi Lang",
-        "fileSize": 135768,
+        "fileSize": 135939,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -191,7 +191,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=animedubhindi.cc&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-3dc9d93f51a8cb2e172ec66efc3050d67d85627d14f5fec940398adbaaa951e8"
+        "fileHash": "sha256-e9e5686a8ea9c9e556930b8e0b2e6a3888c24d814929d3986ff1735aedb81423"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
@@ -203,7 +203,7 @@
             "Phisher98"
         ],
         "description": "Anime and Movies includes (Donghuaword)",
-        "fileSize": 97282,
+        "fileSize": 97422,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "zh",
         "tvTypes": [
@@ -212,7 +212,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-c52d49be6baecf525b8edddfa86b69d7cf83d6f391252f7ee0c72c0e1c31a216"
+        "fileHash": "sha256-d224ce002c1cc2995fb992632a6d1657fd147b43c4bfe334c3649c2ca20f3b83"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
@@ -224,7 +224,7 @@
             "Phisher98"
         ],
         "description": "Anime and Movies",
-        "fileSize": 128460,
+        "fileSize": 128577,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -234,7 +234,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-b479fba492818a7e1d4f532afc2c32d7bf4e1abb78eddc62609ec575cc96118a"
+        "fileHash": "sha256-494ca963851ad22ef4b02ade8ac22ce2f8cf497b13176ca7e13ef18daf02df6c"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
@@ -246,7 +246,7 @@
             "Cloudburst,Lorem Ipsum,Phisher98"
         ],
         "description": "Animes (SUB/DUB)",
-        "fileSize": 256615,
+        "fileSize": 256774,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animepahe.png",
         "apiVersion": 1,
-        "fileHash": "sha256-cac205c3933d58557739ec60bc6c6a79d6bb50b004ed8cc8a45d377a6b28d722"
+        "fileHash": "sha256-4ebadd670da1e0577ce240cb643a81e48a487f863fe6aa256127bc524b69d2bc"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
@@ -268,7 +268,7 @@
             "Phisher98"
         ],
         "description": "Anime/Cartoon in Hindi",
-        "fileSize": 122305,
+        "fileSize": 122437,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -278,7 +278,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.ac&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-7e058a123ec8ffa700271fa8e543eed9a655705bf1dead35fb47ad12c8717cfe"
+        "fileHash": "sha256-5126359fbdbef0d6c8ac1a7fbec62b3b846ef32894c1ff30dc1fc81ea513b882"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
@@ -290,7 +290,7 @@
             "Phisher98"
         ],
         "description": "Anime and Movies",
-        "fileSize": 167063,
+        "fileSize": 167173,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -300,7 +300,7 @@
         ],
         "iconUrl": "https://a.favicon.im/animexin.dev?larger=true",
         "apiVersion": 1,
-        "fileHash": "sha256-94f914108c3b9c51427a0487a9a37f67e1157948a0feb0c1111e346de152ceba"
+        "fileHash": "sha256-c3597611b28984875ffd4d6a856dfc73a5cad792f6d86a431a35c50424792519"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
@@ -312,7 +312,7 @@
             "Phisher98"
         ],
         "description": "AniPm - Watch Anime Online Free",
-        "fileSize": 154048,
+        "fileSize": 154173,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -322,7 +322,7 @@
         ],
         "iconUrl": "https://a.favicon.im/ani.pm?larger=true",
         "apiVersion": 1,
-        "fileHash": "sha256-b709e81510b1357fefee0bf4e3414cfe6d203f4cb34d80c0f125486d475a89a0"
+        "fileHash": "sha256-f57b308e072baa6900e31b402f6a6d646f33e2fca78b3d32956ba1b58f51c9fa"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3",
@@ -334,7 +334,7 @@
             "Phisher98"
         ],
         "description": "AniSnatch - Watch Anime Online Free",
-        "fileSize": 168507,
+        "fileSize": 168603,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -344,7 +344,7 @@
         ],
         "iconUrl": "https://a.favicon.im/anisnatch.to?larger=true",
         "apiVersion": 1,
-        "fileHash": "sha256-4d89e1891c85f0db00f433af5e834a78c91d0142519aa8a66394f4b952c10d81"
+        "fileHash": "sha256-233a276a5b04b31da89cf7df3c153993779b4ab006c5fcfdbc9cb48c4088e7f1"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3",
@@ -356,7 +356,7 @@
             "Phisher98"
         ],
         "description": "AniVortex \u2014 Anime, movies & TV series streaming",
-        "fileSize": 251741,
+        "fileSize": 251817,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -368,7 +368,7 @@
         ],
         "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-d7505493ae6fdd511727003000542a93e9e1801a05079512362ff2585a888e38"
+        "fileHash": "sha256-dc9645d352c79aee38db3eb88d35f372c1c4cb481a349871e9cf3a4dc5d53baf"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
@@ -380,7 +380,7 @@
             "Phisher98,Hexated"
         ],
         "description": "Include: Aniworld & Serienstream (optional login under Extension Settings)",
-        "fileSize": 247278,
+        "fileSize": 247400,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "de",
         "tvTypes": [
@@ -390,7 +390,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=aniworld.to&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-fc26a5f9075323c375a195e3a6d3fefb09659a106b4b2043b6c732dc58a0dea0"
+        "fileHash": "sha256-97e8d035d5a15f15de4c1570035d7ed471a66d9f9e84e7e6afa70893b4a0324b"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
@@ -402,7 +402,7 @@
             "ycngmn"
         ],
         "description": "Anizone.to streams latest anime content in multiple language.",
-        "fileSize": 157732,
+        "fileSize": 157855,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -410,7 +410,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/anizone.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b360d974e0b781fe953f470bb4f8ea47a3cc12c8af43962e3e3080fcb97f1e1b"
+        "fileHash": "sha256-99bd1316b45a880fb0d280e6007204ca7621abbeb6946fbd3364183aeac0fdc5"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BanglaPlex.cs3",
@@ -422,7 +422,7 @@
             "Phisher98"
         ],
         "description": "BanglaPlex",
-        "fileSize": 102321,
+        "fileSize": 102434,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "bn",
         "tvTypes": [
@@ -431,7 +431,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=banglaplex.click&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-ba113fb392abc6f92bf3106597460366fead45abf4a00ab845f0b30c42ea1fbd"
+        "fileHash": "sha256-4b5c2ecf432727bb9965ea4eb7fea0e4314c9796817395be18cfea53b961e767"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3",
@@ -443,7 +443,7 @@
             "Phisher98"
         ],
         "description": "English anime and donghua from chikianimation.com",
-        "fileSize": 126728,
+        "fileSize": 126837,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "zh",
         "tvTypes": [
@@ -452,7 +452,7 @@
         ],
         "iconUrl": "https://chikianimation.com/wp-content/uploads/2026/03/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ead11eee29d1b434f31d43f20797d79083115c2aa3631b682f584f6a57893ab0"
+        "fileHash": "sha256-ad1f48a84d040a8fdd64fa9e882ff6abe7d1ec378d22d522346876d5520533c7"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
@@ -464,7 +464,7 @@
             "Phisher98"
         ],
         "description": "Bangla/Hindi Movies/Series",
-        "fileSize": 323288,
+        "fileSize": 323361,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "bn",
         "tvTypes": [
@@ -474,7 +474,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
         "apiVersion": 1,
-        "fileHash": "sha256-1741fefad92f8e8be7d289a3cc5252cfd80460f2f6864dfd3e58cfae7947fbe3"
+        "fileHash": "sha256-1f4cde66f26d57a022a88b5ac5c1eb30c1d0772d42cb797e5e1326161abca3a3"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
@@ -486,7 +486,7 @@
             "Phisher98"
         ],
         "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
-        "fileSize": 216340,
+        "fileSize": 216447,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -495,7 +495,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=cinemacity.cc&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-f8569d65a1d32330b7400b03b9650c424d766afd0d3bf48ea81fffa3bc604935"
+        "fileHash": "sha256-09f80055b82c8d4020cceb3c043a9de80bdac3fafed119212af277b0db05f300"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3",
@@ -507,7 +507,7 @@
             "Phisher98"
         ],
         "description": "Movies,Series and Anime French Extension ",
-        "fileSize": 120035,
+        "fileSize": 120059,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "fr",
         "tvTypes": [
@@ -516,7 +516,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Coflix.png",
         "apiVersion": 1,
-        "fileHash": "sha256-9a85eb2f7860ac7fbfbda9651146ebb170eebb732c736f26ce5fc96e8270a838"
+        "fileHash": "sha256-61aafa899e9773ccdb03ac1b31d0500f5258a78a02e260b00e245495d6bb6bf3"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Comix.cs3",
@@ -528,7 +528,7 @@
             "phisher98"
         ],
         "description": "Comix \u2014 Read Manga, Manhwa, and Comics directly in CloudStream with custom reader.",
-        "fileSize": 195144,
+        "fileSize": 195259,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -537,7 +537,7 @@
         ],
         "iconUrl": "https://comix.to/assets/uploads/35595e3de3c99889c1bd2c56f3e3714fc0c457.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4e981786f33f315174ec3dad20fb1c610a85ba9e949f3aea5061fe6d4d4f7911"
+        "fileHash": "sha256-0f65a76a6196bf17a3377d0b272d8116abe1daec08e37768135b8634809199b2"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
@@ -549,7 +549,7 @@
             "Phisher98"
         ],
         "description": "Contains BollyZone",
-        "fileSize": 117545,
+        "fileSize": 117686,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -558,7 +558,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://desicinemas.to&size=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-eb5c6164c50a41c4ec696105d6bc6f762c198b8745adcee8758e4aa9bbb41273"
+        "fileHash": "sha256-c86b01c9285b7c76f69bd571f0a8acb4038f802ba3b885f39822a4f6d9d96718"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
@@ -570,7 +570,7 @@
             "Phisher98"
         ],
         "description": "Contains SeaTV (Chinese)",
-        "fileSize": 115753,
+        "fileSize": 115911,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "zh",
         "tvTypes": [
@@ -578,7 +578,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b90e0604a547d6919a1a941e9c64715ba63500ac80f6f6666c2218482a4607d7"
+        "fileHash": "sha256-b2d0055b1ee9135137d1af523887d654da02a3c48af5bf2d76e5f52081e34ce3"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DoraBash.cs3",
@@ -590,7 +590,7 @@
             "Phisher98"
         ],
         "description": "Doremon Show in Hindi",
-        "fileSize": 214229,
+        "fileSize": 214371,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -600,7 +600,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=dorabash.in&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-ea66712ad6172d9832e198d80af521fa29a68105018a6b527998f86d55b768de"
+        "fileHash": "sha256-7048fd7d157953cebc62a87518dd0f2ae416ac79c26d1e3c49885727d962e063"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
@@ -612,7 +612,7 @@
             "Phisher98"
         ],
         "description": "Watch Movies & TvSeries (Multi-Lang)",
-        "fileSize": 159213,
+        "fileSize": 159391,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -621,7 +621,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/dudefilms.png",
         "apiVersion": 1,
-        "fileHash": "sha256-41b4a7f881e204be87740be744876095fec18174fc8735dfaa88d185caca33d4"
+        "fileHash": "sha256-2231fe2a3a6be0d4f4e791d43974eddcf2fe2a53d49ee94beaae66a7220b9034"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
@@ -632,7 +632,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 129852,
+        "fileSize": 129942,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "bn",
         "tvTypes": [
@@ -641,7 +641,7 @@
         ],
         "iconUrl": "https://f.pondit.xyz/fibwatch-logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-eab4cac1b1d4425e20b6bce0d51ae3812d74750d65f3adb94369809bfa2f88a4"
+        "fileHash": "sha256-2d175a75743ba1dd88827eb5c11019ed2e763d8a7233700fa052d9fd7788b8eb"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
@@ -654,7 +654,7 @@
             "Dilip"
         ],
         "description": "Movies & Series",
-        "fileSize": 111803,
+        "fileSize": 111915,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "ta",
         "tvTypes": [
@@ -663,7 +663,7 @@
         ],
         "iconUrl": "https://i.ibb.co/SwQRhsn/20241016-074942.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-8ee4aba68f319a0f9b70956fc30e43cbc481dfaa8cf5e3fb21f476dac214037d"
+        "fileHash": "sha256-38660646abb8ad02023b0abaa0b5277c4447fe197aaa2d7420d50f015bf5f177"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
@@ -675,7 +675,7 @@
             "Phisher98"
         ],
         "description": "4K Movies Extension by HDHUB4U",
-        "fileSize": 150332,
+        "fileSize": 150418,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -684,7 +684,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-eeaa45361c4c38ff25fdcc16c7415fe6ef18bc81901f2a25d05f330eac8c31c5"
+        "fileHash": "sha256-656176444f15e8e7688946e63e706272f61de3f8c37f82c582e59de0f704ef9f"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/GoldenAudiobooks.cs3",
@@ -697,7 +697,7 @@
             "Anonymous Contributor"
         ],
         "description": "GoldenAudiobooks \u2014 Free online audiobooks streaming with chapter navigation.",
-        "fileSize": 89410,
+        "fileSize": 89471,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -705,7 +705,7 @@
         ],
         "iconUrl": "https://a.favicon.im/goldenaudiobooks.com?larger=true",
         "apiVersion": 1,
-        "fileHash": "sha256-46894761f3d6717efbdac5f74536e067cdf5aced5edf519c62d3d7f25ae7d48f"
+        "fileHash": "sha256-d6b10348d73d83133981f6ce119f00b9ed83f0afb99d2ad4d606495e76975590"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
@@ -717,7 +717,7 @@
             "Phisher98"
         ],
         "description": "Movies and Series (Mostly 720p)",
-        "fileSize": 117265,
+        "fileSize": 117348,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -726,7 +726,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=goojara.to/&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-1c17361fa1dae24b365d8846a4baa58e9ffa67cfad10ddb609cfa158b80cf626"
+        "fileHash": "sha256-27bcd2339551fda28ba12fa15bc858a6269a8c90c2a10d2cdd35bed0a33dd032"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3",
@@ -738,7 +738,7 @@
             "phisher98"
         ],
         "description": "Gotaku Anime with Soft sub, Hard sub and Dub",
-        "fileSize": 178170,
+        "fileSize": 178330,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -748,7 +748,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=gotaku.to&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-2b63ad388a5c1dcefec48a8f391bf89eaf272d748591bd93cfbe6571a9ad93eb"
+        "fileHash": "sha256-64f3c466e87c5abf5c1730c211ec490c9be87dfdd208d61a215b2dcab8e6f531"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
@@ -759,7 +759,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 167092,
+        "fileSize": 167242,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -769,7 +769,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b04dce874f213c4eb9581780739b9d12cd07e818160fcce7efb1ad9c10d37b15"
+        "fileHash": "sha256-f9b97067a252076fd7f82d4499e1a78eb405fec402e5c1d93c72c62dfd584f11"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3",
@@ -781,7 +781,7 @@
             "Phisher98"
         ],
         "description": "Hdmovie2",
-        "fileSize": 133195,
+        "fileSize": 133317,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -790,7 +790,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hdmovie2.png",
         "apiVersion": 1,
-        "fileHash": "sha256-7b469defaf207feb017c1fc56545243fcb90850a066c4d2844ed576a29609929"
+        "fileHash": "sha256-810adb5ad48cd05a12b5281fcb7d7fcd9d86c16897a835371390633a3d152281"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3",
@@ -801,7 +801,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 133011,
+        "fileSize": 133130,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -810,7 +810,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-ce629b92131ba6d59638725c27a2f2334b7e5a90c506d4fac6f234495e7f1c21"
+        "fileHash": "sha256-cde253119b36575e8c28aa32794f6de71a1e25b32503be21bd97864da5fc4d54"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hindmoviez.cs3",
@@ -822,7 +822,7 @@
             "Phisher98"
         ],
         "description": "Watch Movies & TvSeries (Multi-Lang)",
-        "fileSize": 137544,
+        "fileSize": 137672,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -831,7 +831,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hindmoviez.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e7688d37bbf38001dae3212b6fe93f7cb6c3cdd991c6d3c498e8bcd184793c37"
+        "fileHash": "sha256-e003dda866c6944dc4e9675a1a8af5f9469b49f83e4e8576bf5868ffbc6fc8de"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
@@ -842,7 +842,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 236962,
+        "fileSize": 237111,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "id",
         "tvTypes": [
@@ -853,7 +853,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/idlix.png",
         "apiVersion": 1,
-        "fileHash": "sha256-921230feed90d7b733ae1e8a4c97118ef2a2394327ecf3e1352397e1831d1cc8"
+        "fileHash": "sha256-4fcde7a8bfae08d0162adf06bf72c8ae13410dab7c0b1cd0c812b36656f0a36f"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IPTVPlayer.cs3",
@@ -865,7 +865,7 @@
             "Phisher98,Adippe"
         ],
         "description": "IPTV Player",
-        "fileSize": 93625,
+        "fileSize": 93730,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -873,7 +873,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/IPTV.png",
         "apiVersion": 1,
-        "fileHash": "sha256-57c146a46240771b83c8bd34899b7a34794a72e205a21cebbd9731a276e4359c"
+        "fileHash": "sha256-85a7e0e7895086071786e54293e3e1a19ff41eef68c59793a1249b76b20264a9"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
@@ -885,7 +885,7 @@
             "Phisher98"
         ],
         "description": "Movies/Series/Anime",
-        "fileSize": 253477,
+        "fileSize": 253582,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -898,7 +898,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamflare.png",
         "apiVersion": 1,
-        "fileHash": "sha256-dfdced39514cce4cf50842ad361f0d12e01e1d3c8feacb29e579afd57d5c4c90"
+        "fileHash": "sha256-0a56bd840845b20a58585a317e6387fd5dbd44f3814be574782c931d58373084"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
@@ -910,7 +910,7 @@
             "Phisher98"
         ],
         "description": "Jellyfin is a Free Software Media System that puts you in control of managing and streaming your media",
-        "fileSize": 202185,
+        "fileSize": 202275,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -921,7 +921,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/jellyfin.png",
         "apiVersion": 1,
-        "fileHash": "sha256-19bf2b849bf9d77c2ec56a86cdd3dac53ae80f6474bffc788e17ac23f3d86a5e"
+        "fileHash": "sha256-518791dcc870fe50a094c5d0c1309fd31e9f72d303de507abd5133fd99d6a2fe"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kartoons.cs3",
@@ -933,7 +933,7 @@
             "Phisher98"
         ],
         "description": "Kartoons (Cartoon & Animes)",
-        "fileSize": 210669,
+        "fileSize": 210839,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -943,7 +943,7 @@
         ],
         "iconUrl": "https://kartoons.me/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d89f0b7f6392beb0ef00e68e4afbd4c7db09929eb51aee4320a22050eb066ceb"
+        "fileHash": "sha256-d4ad33ab873213d01920945ba5916f487f4aa0a76acc88556d943dbf28955ddb"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
@@ -954,7 +954,7 @@
         "authors": [
             "Phisher98,Hexated"
         ],
-        "fileSize": 134621,
+        "fileSize": 134764,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -964,7 +964,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/KAA.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5ada21494ef338d30e40d08feae12a953ce0baf0a678b30e21703ccfc7cdb6b1"
+        "fileHash": "sha256-393f43d4b081f2661e59ce8d72735b154a94f5962ebcf8d3cb44f5a909b1d0aa"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
@@ -976,7 +976,7 @@
             "Phisher98"
         ],
         "description": "Kimera (kimeraweb.com) - Movies, Series, Anime, Dramas, Donghua in Spanish (Latino)",
-        "fileSize": 148942,
+        "fileSize": 149025,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "mx",
         "tvTypes": [
@@ -987,7 +987,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=kimeraweb.com&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-ea99248d0bae327059d610706c48495fa78a90fef1a4be11165564455684e0cd"
+        "fileHash": "sha256-8f0f2ff988240d9ef6b60a1d6f3be184b80bbcd224d6b12a22a9ef297ca2b632"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
@@ -998,7 +998,7 @@
         "authors": [
             "Phisher98,Hexated,Peerless"
         ],
-        "fileSize": 116788,
+        "fileSize": 116913,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1009,7 +1009,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.co&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-d28c17f49044b4d8601c1a82a66257279b2a70ceb60a8c972144f7ce7eaf33ef"
+        "fileHash": "sha256-220336c8b5b1a1ef3e66ddf1c1717521a50d719750600ba865187d8ef53f21e8"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Latanime.cs3",
@@ -1021,7 +1021,7 @@
             "Phisher98"
         ],
         "description": "(Mexican) Anime Extension",
-        "fileSize": 89374,
+        "fileSize": 89503,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "mx",
         "tvTypes": [
@@ -1031,7 +1031,7 @@
         ],
         "iconUrl": "https://latanime.org/img/logito.png",
         "apiVersion": 1,
-        "fileHash": "sha256-7a707e19c7d15ad4f72cd372d1c4fcd93255341625d3944a360ab751586e66de"
+        "fileHash": "sha256-e52f425c72906924e3a52cfaa529db2c0bbfc7ed58a81d11567b160f5a44d661"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
@@ -1042,7 +1042,7 @@
         "authors": [
             "Hexated,Phisher98"
         ],
-        "fileSize": 126651,
+        "fileSize": 126738,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "id",
         "tvTypes": [
@@ -1052,7 +1052,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=d21.team&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-3c18d1b9e4ed161d337583866acf4c617d9db352aa9ea3261ea4cfae3720ca5a"
+        "fileHash": "sha256-329d447a4fbeff843170efa2889688f6fd23c1916ccfe0777683bd90394f88cf"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MassTamilanProvider.cs3",
@@ -1064,7 +1064,7 @@
             "Phisher98,LikDev-256"
         ],
         "description": "Indian Multi-language Music Provider",
-        "fileSize": 91352,
+        "fileSize": 91458,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "ta",
         "tvTypes": [
@@ -1073,7 +1073,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MassTamilanProvider/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e13a8ebedb79191047d8a350b8635e37a67e8e5a3b3057020d22ac61ba351cba"
+        "fileHash": "sha256-0d3841112bba05cc6ca341a7d14b07d61a41ee32bcd89602f546812ff8c78ff0"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Megakino.cs3",
@@ -1085,7 +1085,7 @@
             "Phisher98"
         ],
         "description": "Movies,Series and Anime German Extension ",
-        "fileSize": 93830,
+        "fileSize": 93945,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "de",
         "tvTypes": [
@@ -1093,7 +1093,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Megakino.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-b50c148f9804039d05428a6f361ef412405ffd0c276363fa92c2cd7ff9f92c9c"
+        "fileHash": "sha256-a635ec86d33f0a16ff1ccc2ea617bf1d4a7bb1f67a17c6cd046054812e014eb3"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Microtv.cs3",
@@ -1105,7 +1105,7 @@
             "Phisher98"
         ],
         "description": "Watch short vertical dramas & reels from multiple Indian short platforms",
-        "fileSize": 114059,
+        "fileSize": 114146,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1114,7 +1114,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MicroTV.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5ff061ac1b3143cfbefb7a4d274359fc9eefcdaa940f4cbb16a93488a27f33a3"
+        "fileHash": "sha256-285a34d4db82cc538380fd75083dc4a8b5ef7b1cd416be7d8a1a09f2457bb51d"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
@@ -1126,7 +1126,7 @@
             "NivinCNC,Phisher98"
         ],
         "description": "Multi Language Movies and Series Provider",
-        "fileSize": 279080,
+        "fileSize": 279176,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1135,7 +1135,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/moviebox.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4b99788ea1a9b0c5216bfd2c50c2adfbd67b758c37f7225fa4ef1c7469cb2129"
+        "fileHash": "sha256-93803ab6dde31b711dc01c65ce775c21af566586e494e21be1001bc9ac3fe138"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieNestBD.cs3",
@@ -1147,7 +1147,7 @@
             "Phisher98"
         ],
         "description": "Watch Movies & TV Series from MovieNestBD",
-        "fileSize": 202179,
+        "fileSize": 202301,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "bn",
         "tvTypes": [
@@ -1157,7 +1157,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=movienestbd.best&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-81a583b521f6dfb384ae5c691abbde8719170960104634d841ec8726ef25778c"
+        "fileHash": "sha256-4bce7bf36867d5fc98dddf6a1eeefe1face2d432e97acad53725f6248f049c46"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
@@ -1169,7 +1169,7 @@
             "Phisher98"
         ],
         "description": "Movies4u",
-        "fileSize": 177131,
+        "fileSize": 177257,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1178,7 +1178,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movies4u.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0d057f4a8e180599af04af3ba45753dd16b6100ac74fe614f6a739c5341fd1a6"
+        "fileHash": "sha256-2796985904c989742058246e29f6fd7a76c7f1e690ca07a5d19ef8ac8c8ff3c9"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MoviesDrive.cs3",
@@ -1191,7 +1191,7 @@
             "Phisher98"
         ],
         "description": "High Quality Movies and TV Shows",
-        "fileSize": 155246,
+        "fileSize": 155334,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1202,7 +1202,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MoviesDrive.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0fadeeb3c77b9f4cae808c365c25f143db7fa912fa14b274c41aeff54b65a284"
+        "fileHash": "sha256-c8a3b1517bbd990551a8a627d7bd606ab098504defec91cb5d42d6041f1fc251"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
@@ -1215,7 +1215,7 @@
             "Phisher98"
         ],
         "description": "Includes TopMovies",
-        "fileSize": 153056,
+        "fileSize": 153165,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1226,7 +1226,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Moviesmod.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0c52cca6edf3460076ed19266c6098bdf9b4e61d4f6efb6dc1eb1342cbf76779"
+        "fileHash": "sha256-8428e9d225f3b3b9ed94a74e30c8d011150dd54db37297ca07403d04ee966075"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
@@ -1238,7 +1238,7 @@
             "Phisher98"
         ],
         "description": "Indian Multi-language HD Provider",
-        "fileSize": 197124,
+        "fileSize": 197241,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1248,7 +1248,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MultiMoviesProvider/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-405f628a0119c1e87971312b6181fd3c8df0ba7ffac012bce476f558321dd711"
+        "fileHash": "sha256-500e6b573c51289eaddff8b50ad289d5fcfe67877267d5b689e20b3fb8a34d1f"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Netcinez.cs3",
@@ -1260,7 +1260,7 @@
             "Phisher98"
         ],
         "description": "Movies,Series and Anime Portuguese Extension ",
-        "fileSize": 90608,
+        "fileSize": 90692,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "pt-br",
         "tvTypes": [
@@ -1269,7 +1269,7 @@
         ],
         "iconUrl": "https://cdn.bcdn.zip/wp-content/uploads/2017/04/nc-header-responsive.png",
         "apiVersion": 1,
-        "fileHash": "sha256-96468e7136f84c8706e5718b9b875fa4316d9526f8c61510e810ffcbd61ac7ef"
+        "fileHash": "sha256-c6007bf5d565f9af801b1bfcbaf9e47ab017ddbb8ad66ad0bce19d797a25abf9"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ObejrzyjTo.cs3",
@@ -1281,7 +1281,7 @@
             "Phisher98"
         ],
         "description": "Obejrzyj.to - Polski serwis z darmowymi filmami i serialami online",
-        "fileSize": 187414,
+        "fileSize": 187502,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "pl",
         "tvTypes": [
@@ -1290,7 +1290,7 @@
         ],
         "iconUrl": "https://www.obejrzyj.to/favicon/icon-512x512.png",
         "apiVersion": 1,
-        "fileHash": "sha256-47c92613c9d639947de67c73c389799237a338f6c771f79399eb3b6fcc834607"
+        "fileHash": "sha256-dd006beae84cf3d03ae19ee175bc4609629c6cad623f383e59ed24357bb0e9ba"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OHLI24.cs3",
@@ -1302,7 +1302,7 @@
             "Phisher98"
         ],
         "description": "Anime and movies with Korean subtitles only (no Korean audio)",
-        "fileSize": 93382,
+        "fileSize": 93456,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "ko",
         "tvTypes": [
@@ -1312,7 +1312,7 @@
         ],
         "iconUrl": "https://ani.ohli24.com/img/logo@2x.png",
         "apiVersion": 1,
-        "fileHash": "sha256-39a18e4f7342d4c82c6e32adc64446aee32bec4bbbd78907cf41b590158ae454"
+        "fileHash": "sha256-8c13d28969ce27a600f0c0a758aa73742c7d855d0d53fd5f747ffdd89b29b62a"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
@@ -1324,7 +1324,7 @@
             "Phisher98"
         ],
         "description": "One Pace",
-        "fileSize": 127119,
+        "fileSize": 127222,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1332,7 +1332,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/onepace.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2fdd2f7045bd4602be72d15e0930f125988865fb593e948f99327c313969c18a"
+        "fileHash": "sha256-3a3988ff4d8deaf5654cb4952a9818f9e0291372de27ccaa4b3660ca7f9554b4"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
@@ -1344,7 +1344,7 @@
             "Phisher98"
         ],
         "description": "Asian Dramas",
-        "fileSize": 136269,
+        "fileSize": 136385,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1353,7 +1353,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-b325b07930e086636eb59a255e624f5b4694260f9dbe04162e0cde9d9f202277"
+        "fileHash": "sha256-4559b4dee04f4e6fe9ccadbf1df25ac358757914b43f30734d1ad9e825dff0d7"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pencurimovie.cs3",
@@ -1365,7 +1365,7 @@
             "Phisher98"
         ],
         "description": "Pencurimovie ",
-        "fileSize": 89370,
+        "fileSize": 89427,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "id",
         "tvTypes": [
@@ -1374,7 +1374,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww21.pencurimovie.sbs&size=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-09d64cf95293f79ce111ee17b5c962018e9d3d02aab2cf08bfd33fc4a80e3081"
+        "fileHash": "sha256-746b8f4890609ba53dd0da7f53e257b77176186191df8b91d9b81e2b9e348609"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pinoymoviepedia.cs3",
@@ -1386,7 +1386,7 @@
             "Phisher98"
         ],
         "description": "Contains Bluray7",
-        "fileSize": 95684,
+        "fileSize": 95752,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "fil",
         "tvTypes": [
@@ -1395,7 +1395,7 @@
         ],
         "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pinoymoviepedia.ru&size=16",
         "apiVersion": 1,
-        "fileHash": "sha256-3d0006e822f11b6fb3053a8eb5f4c4736894f5fc785eb6438dc5f0d0ba12d2e7"
+        "fileHash": "sha256-d26f73223bbce6bd71aef678070b836a75cb9f1acb2f941f11d85546137b7e4c"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3",
@@ -1407,7 +1407,7 @@
             "Phisher98"
         ],
         "description": "Anime/Cartoon in Hindi",
-        "fileSize": 139278,
+        "fileSize": 139434,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1417,7 +1417,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/piratexplay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-64dc980163610ced988cb3f98067254dd8fb2fed795cdfda6cecee186ede5714"
+        "fileHash": "sha256-a504641b1ce39d370e1d70406d2405af2dc89746835fc6d5a433f2dd3ecad616"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3",
@@ -1429,7 +1429,7 @@
             "Phisher98,Duro92"
         ],
         "description": "PMSM (Pencuri Movie Sub Malay)",
-        "fileSize": 113394,
+        "fileSize": 113474,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "id",
         "tvTypes": [
@@ -1438,7 +1438,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww192.pencurimoviesubmalay.motorcycles&size=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-df128840800dfe4069ae6b92e4a965e9a9a95e7e9b339532dd67b77ce853c947"
+        "fileHash": "sha256-46d117d388e1e0c5971016712bb76eeafdd376034f9ec88bf7323f922b32c133"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PublicSportsIPTV.cs3",
@@ -1450,7 +1450,7 @@
             "Phisher98"
         ],
         "description": "Sports Live Streams (FanCode)",
-        "fileSize": 98115,
+        "fileSize": 98203,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1458,7 +1458,7 @@
         ],
         "iconUrl": "https://www.thestatesman.com/wp-content/uploads/2021/05/fancode.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-c999c495fb0d17316859dc799ddcc02667a1af80b24a8296767428932b639aa4"
+        "fileHash": "sha256-82f2865bdafd03ae1b9481856461b337a1e63c89d0c53f5954ed2086dcab6afa"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/QuickIPTV.cs3",
@@ -1470,7 +1470,7 @@
             "Phisher98"
         ],
         "description": "Includes PirateIPTV,Sports IPTV,Japanese IPTV,Sony IPTV",
-        "fileSize": 97252,
+        "fileSize": 97334,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1478,7 +1478,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-c6d955ee837ed253d37f8bee3329e64602e19238af8590aa4007b138d64ab77e"
+        "fileHash": "sha256-960ff522af6f14d010208b6855da4b51bbe103b9a3862910f0af8e4a21ae065b"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Reanime.cs3",
@@ -1489,7 +1489,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 151277,
+        "fileSize": 151381,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1499,7 +1499,7 @@
         ],
         "iconUrl": "https://reanime.to/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-eb620d73e3fabbd45f88e9043148d86b685be2f71610ac781ad9befb57b4d957"
+        "fileHash": "sha256-4dccafbe94b622702c38faf4bafe7fcf85e63991c6cd3f1b5f7f2716d38b1996"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3",
@@ -1511,7 +1511,7 @@
             "Phisher98"
         ],
         "description": "Ringz App",
-        "fileSize": 103501,
+        "fileSize": 103635,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1521,19 +1521,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ringz.png",
         "apiVersion": 1,
-        "fileHash": "sha256-56dcd7cc8aef64c7a963c551bb8bd4db869c71c775d66e46095a126a9035b26b"
+        "fileHash": "sha256-d936de7b1ac1dea3ac85fc1c6d474ec55d8df6f6529e8617a36b9b41e1983240"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
         "status": 1,
-        "version": 22,
+        "version": 23,
         "name": "ShowBox",
         "internalName": "ShowBox",
         "authors": [
             "Phisher98"
         ],
         "description": "ShowBox (Retrieve the cookie using Login with Google to properly utilize ShowBox.",
-        "fileSize": 241275,
+        "fileSize": 241386,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1544,12 +1544,12 @@
         ],
         "iconUrl": "https://miro.medium.com/v2/1*DyU8bmnyyEiJbFROEXO2VA.png",
         "apiVersion": 1,
-        "fileHash": "sha256-25907af8185e42e8df531f092e5400165a75a4238156b5ee98b25dedc6dd39c4"
+        "fileHash": "sha256-e33fdc7b6e7578b112804f4bc6373755fc2990afcddac7fc626151fd640976a8"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 737,
+        "version": 738,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -1557,7 +1557,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2456454,
+        "fileSize": 2456431,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1570,7 +1570,7 @@
         ],
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-9560e673d32caf89d9806295ad2244777d14c8c7fd778c6a8e5ef2665f07f0dd"
+        "fileHash": "sha256-7e1fbdf752d9511c31f3186262b234e134d28c26b28d7a744acc3463ab00b79e"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
@@ -1582,7 +1582,7 @@
             "Hexated,phisher98,erynith"
         ],
         "description": "[!] Requires Setup \n- Allows you to use any Stremio addon by pasting their manifest.json url",
-        "fileSize": 204126,
+        "fileSize": 204227,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1592,7 +1592,7 @@
         ],
         "iconUrl": "https://files.catbox.moe/ol63rm.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e2749cfe7a449892757eb5fb152b033e963f04dce91241fa67a8754bc3d362cb"
+        "fileHash": "sha256-c924e91ef67380d09410b386fac78a953c26a8b8e329d99fe0688b824bed2c81"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
@@ -1604,7 +1604,7 @@
             "Hexated,phisher98"
         ],
         "description": "[!] Requires Setup \n- StremioX allows you to use stream addons \n- StremioC allows you to use catalog addons",
-        "fileSize": 299054,
+        "fileSize": 299165,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1613,19 +1613,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hexated/cloudstream-extensions-hexated/master/StremioX/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3d68c04a18ca0a283455b02ec021094c4969c09ba1120cd9aa4af9ad1edc6c8b"
+        "fileHash": "sha256-aea67384a8aaaaa54e9045d628b084c864abd1cb1f985224e70ec7692d622945"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
         "status": 1,
-        "version": 50,
+        "version": 51,
         "name": "SuperStream",
         "internalName": "SuperStream",
         "authors": [
             "Phisher98"
         ],
         "description": "SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.",
-        "fileSize": 259209,
+        "fileSize": 259256,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1638,7 +1638,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.showbox.media/&size=256",
         "apiVersion": 1,
-        "fileHash": "sha256-d7168782570e1c3861574d37e88129630818c77cdb03f215ce16fe7a5dc8f110"
+        "fileHash": "sha256-dc792b40e182f4d6162303bbcfdf81873e3a224d52e676af0b789f64afa3ac66"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Tamilblasters.cs3",
@@ -1650,7 +1650,7 @@
             "rockhero1234,phisher98"
         ],
         "description": "Movies & Series",
-        "fileSize": 115998,
+        "fileSize": 116115,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "ta",
         "tvTypes": [
@@ -1659,7 +1659,7 @@
         ],
         "iconUrl": "https://i.postimg.cc/FRwFFtyT/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5859b54ff839dfa691492c5e8e5dc30afe7ffd2b7f5ea7bbeb95aabfdafcda7e"
+        "fileHash": "sha256-ee7e0665dc54d45a3e1588f14850e0f68e4f28c6395e0991b205a26bf0f799d2"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
@@ -1671,7 +1671,7 @@
             "Phisher98"
         ],
         "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies (direct stream / magnet / torrent)",
-        "fileSize": 203796,
+        "fileSize": 203887,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "ta",
         "tvTypes": [
@@ -1679,7 +1679,7 @@
         ],
         "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
         "apiVersion": 1,
-        "fileHash": "sha256-fe4713f803c78685c4babd417cad576fc0480aa92babd0d88bacc76e4ea6ca8b"
+        "fileHash": "sha256-9a77b364414642d90535cfc2b13b73c2d16f7a5c120ba8a3e613d6e1cdea388a"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
@@ -1691,7 +1691,7 @@
             "Phisher98"
         ],
         "description": "ToonHub4u Multi Language",
-        "fileSize": 100848,
+        "fileSize": 100983,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1701,7 +1701,7 @@
         ],
         "iconUrl": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
         "apiVersion": 1,
-        "fileHash": "sha256-6eb405248529cd38fea188155814ee9bdfc358da7f152de76db6eeb4c37f3928"
+        "fileHash": "sha256-290365d635113a8558cdb822b3a64be2b694555236d535ea33bc3ed8745eb886"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
@@ -1713,7 +1713,7 @@
             "Phisher98"
         ],
         "description": "ToonStream Multi Language",
-        "fileSize": 138042,
+        "fileSize": 138100,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1725,7 +1725,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/toonstream.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0ab55626bbe179c2818335568699d5bc1803e4741872e6c15f8318313c4a37b4"
+        "fileHash": "sha256-0a4a55ca9ea88dff7f8a5a69557c0daf1c814710eeae4cb8b0f0c4bb717ffac0"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
@@ -1737,7 +1737,7 @@
             "Phisher98"
         ],
         "description": "ToonTales",
-        "fileSize": 86161,
+        "fileSize": 86206,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1745,7 +1745,7 @@
         ],
         "iconUrl": "https://www.toontales.net/wp-content/themes/toontales/images/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-821f29b8e9e8bb043707dc032e9b298cb6f039952aca37600e2a81d3acf35937"
+        "fileHash": "sha256-0e1a8e5952a5cdd528cf0b998d646eccbc083e92df88b1e7fe885243591e741e"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
@@ -1757,7 +1757,7 @@
             "Phisher98"
         ],
         "description": "Top Cartoon",
-        "fileSize": 86205,
+        "fileSize": 86300,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1765,7 +1765,7 @@
         ],
         "iconUrl": "https://www.topcartoons.tv/wp-content/uploads/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-9d8699f0ef0e8bbe4ee4f361a001883d908a892a93947d42ac999beb7b95142a"
+        "fileHash": "sha256-b7f51e5bdd1113740daa9b0b88bbe5164ec2155d6957d18de819f3bc4bdcf8bd"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topstreamfilm.cs3",
@@ -1777,7 +1777,7 @@
             "Phisher"
         ],
         "description": "Filme  and Serien (German)",
-        "fileSize": 91980,
+        "fileSize": 92080,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "de",
         "tvTypes": [
@@ -1786,7 +1786,7 @@
         ],
         "iconUrl": "https://www.topstreamfilm.live/templates/topstreamfilm/images/logo-1.png",
         "apiVersion": 1,
-        "fileHash": "sha256-cc1fdb21bef9a3126a22d0871d6148335dfd5918d7edce5a6f9c04c28fd0e171"
+        "fileHash": "sha256-315aeb2adb6803343f421c3f0b77ffaf3fbcb56d3cc037e2d4db710d61ab66eb"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
@@ -1798,7 +1798,7 @@
             "Phisher98"
         ],
         "description": "#1 Best Extension \u2013 MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
-        "fileSize": 342056,
+        "fileSize": 342231,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1810,7 +1810,7 @@
         ],
         "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0cd8e010236664bd4e0444f654fae0b45bd8283562f71f2199a79801f5116007"
+        "fileHash": "sha256-b12a71e630b23a9dd2400cfbd568619715d203c3caedf4b9d6d3776369f3999d"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
@@ -1822,7 +1822,7 @@
             "Phisher98"
         ],
         "description": "Indian Multi-language 4K Provider",
-        "fileSize": 138679,
+        "fileSize": 138815,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1831,7 +1831,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-a9b33a9162c582d80966f7a02cef6698632088bf7d53ede0f1cd6b8899c605b1"
+        "fileHash": "sha256-7fda07fe0a10d06fe9a42179b92caee78eef3ec1d4d61df27e8bab4d3ddf3530"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
@@ -1843,7 +1843,7 @@
             "RowdyRushya,Phisher98"
         ],
         "description": "The ultimate all-in-one home screen: mix sections from all your extensions, smart rows (Trending Everywhere, Fresh, Surprise Me), unified ranked search, section health, cloud sync and watch party",
-        "fileSize": 561694,
+        "fileSize": 561834,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1851,7 +1851,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ultima.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-02b8abe68c44e696d09f56f3439d32c55160f9bc8ff25c355de6af2c3dc8efd9"
+        "fileHash": "sha256-40570aea538fa755a8ed3dd964a9f01d7cadafc4d5ac62ebb550e8f7bda0366c"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/VegaMovies.cs3",
@@ -1864,7 +1864,7 @@
             "Phisher98"
         ],
         "description": "Includes Rogmovies, GokuHD",
-        "fileSize": 155036,
+        "fileSize": 155129,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1875,7 +1875,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/VegaMovies.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-7589d93ab96dded614db1204a00cb81abdd2ee8d6d8071b235d33e44f4e11a7d"
+        "fileHash": "sha256-c135d68f9bdcb43ce08ed285424b5efe97fa468859b8d0de847c96cc70bd610c"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
@@ -1887,7 +1887,7 @@
             "Phisher98"
         ],
         "description": "Synchronized Watch Party: Watch movies and series together with real-time playback sync, persistent chat window, and host moderation.",
-        "fileSize": 249420,
+        "fileSize": 249515,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1895,7 +1895,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/w1.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-fc8f51eb4eced8686a605d7b98e8068aff7ed192076174606b683f3bbfa4a733"
+        "fileHash": "sha256-0dc70f3ad021229ffc8be5ba88d8f8c5f8f4622222de5731872c2343883fbd8a"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
@@ -1907,7 +1907,7 @@
             "Phisher98"
         ],
         "description": "Watch Latest Movies",
-        "fileSize": 254365,
+        "fileSize": 254502,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1920,7 +1920,7 @@
         ],
         "iconUrl": "https://huh.xdmovies.wtf/assets/logo1.png",
         "apiVersion": 1,
-        "fileHash": "sha256-f12304840bd3cc0b93c6b34db52ad2884a89c4927462a7b7a9cdf07ea8d1604b"
+        "fileHash": "sha256-1efb92cfa0580c5f727dd8eddefba3ece2bd8f4eede4199cb235f095de1dfacd"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XonProvider.cs3",
@@ -1932,7 +1932,7 @@
             "Phisher98"
         ],
         "description": "Xon Provider for Anime and Cartoons - Tamil, Hindi, Telugu, English, Japanese",
-        "fileSize": 119786,
+        "fileSize": 119870,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1942,7 +1942,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
         "apiVersion": 1,
-        "fileHash": "sha256-17a3adb3f20620be1b6b48b9ef82d325980aa508fe9ad900893a75c7bf9e067d"
+        "fileHash": "sha256-c2fd8abd96b3f07fa81c6a2c14b49d6b1a1cec2a4334cfadc4202baf0f84e715"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
@@ -1954,7 +1954,7 @@
             "Phisher98"
         ],
         "description": "YTS Movies 4K Support (Torrent)",
-        "fileSize": 91054,
+        "fileSize": 91158,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1963,7 +1963,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/yts.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d913b56e115e22d3468caa1c4e52397f91e4c45866ba88cf9b587ac1a9784919"
+        "fileHash": "sha256-c67bf330d844e6736feeeff8b3d3781cdf6647d1024a2c7f5aa6be94263748db"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ZDKSerials.cs3",
@@ -1974,7 +1974,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 96189,
+        "fileSize": 96332,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -1982,7 +1982,7 @@
         ],
         "iconUrl": "https://zdkserials.site/wp-content/uploads/2026/03/cropped-ZD-1-1-192x192.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-3f83b3df3af7235a0944480748c4f69a68503737ffd4938f42134237af45ce1e"
+        "fileHash": "sha256-09aab193bd7ac78096e6d92555a84325cdb417a45a738d3668a14ee6ed660c84"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
@@ -1993,7 +1993,7 @@
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 231757,
+        "fileSize": 231803,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -2003,6 +2003,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/zing.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-348ece57b984ddd9978bd58c9f1e394de12bed4217738808ad1b9ddf19301b1d"
+        "fileHash": "sha256-e546ac564ffa1ef3252197c3fe6eaeb1604b28732c75d147ac231819dfd1df95"
     }
 ]
