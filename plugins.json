@@ -644,6 +644,27 @@
         "fileHash": "sha256-a660bf77b1c4394cbe85ac8a379e2802bfcccfb7333a206165a5ba3904b68217"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Film4K",
+        "internalName": "Film4K",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Film4K - movies and series with HLS streams, Vietnamese dub and subtitles",
+        "fileSize": 134633,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "vi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://fiml4k.fun/apple-touch-icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-6aa1a3cc1ce3c1469685ab48b7e9b290413a1a3083fd239197b1347046e1a388"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
         "status": 1,
         "version": 15,
