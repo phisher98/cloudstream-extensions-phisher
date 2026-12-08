@@ -1662,27 +1662,6 @@
         "fileHash": "sha256-3dfbbcf87c98682fabb27b097209832db499ebddededabde9a23f287f7e3def7"
     },
     {
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Tamilblasters.cs3",
-        "status": 1,
-        "version": 16,
-        "name": "Tamilblasters",
-        "internalName": "Tamilblasters",
-        "authors": [
-            "rockhero1234,phisher98"
-        ],
-        "description": "Movies & Series",
-        "fileSize": 183962,
-        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "language": "ta",
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "iconUrl": "https://i.postimg.cc/FRwFFtyT/logo.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-ab2299c9dee98c1acfc7ea0425fa7d0fa95d70afa57688043a4189aa35a3d5de"
-    },
-    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
         "status": 1,
         "version": 4,
