@@ -537,27 +537,6 @@
         "fileHash": "sha256-8977fc5518bf76b7ca8ad283d3e79425cd3ca697fc05fe830f53cad5c5092c6c"
     },
     {
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Comix.cs3",
-        "status": 1,
-        "version": 12,
-        "name": "Comix",
-        "internalName": "Comix",
-        "authors": [
-            "phisher98"
-        ],
-        "description": "Comix \u2014 Read Manga, Manhwa, and Comics directly in CloudStream with custom reader.",
-        "fileSize": 277131,
-        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "language": "en",
-        "tvTypes": [
-            "Others",
-            "Anime"
-        ],
-        "iconUrl": "https://comix.to/assets/uploads/35595e3de3c99889c1bd2c56f3e3714fc0c457.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-818af16bb331152bbddc483710161484fadf682d62dbadb469e6ede65ae162ae"
-    },
-    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
         "status": 1,
         "version": 21,
