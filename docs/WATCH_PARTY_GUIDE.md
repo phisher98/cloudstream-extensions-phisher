@@ -1,120 +1,130 @@
-# 🎉 WatchParty (Watch Together): Setup & User Guide
+# 🎉 Watch Party (Watch Together): Setup & User Guide
 
-Watch movies, anime, and series in **perfect synchronization** with your friends across Android devices, Android TV, tablets, and phones using the **WatchParty** extension (also integrated into **Ultima**) for Cloudstream.
+Watch movies, anime and series **in sync** with friends across phones, tablets and Android TV. Watch Party is built into **Ultima** (and also available as the standalone **WatchParty** extension) for CloudStream.
 
----
-
-## 🌟 Features Overview
-
-- 🔄 **Real-Time Playback Synchronization**: Play, pause, and seek actions are synced instantly from the host to all participants using Firebase Server-Sent Events (SSE).
-- 🎬 **Automatic Media & Episode Following**: When the host starts a movie or switches episodes, participants automatically load the same stream if they have the provider installed.
-- 💬 **In-Player Live Chat & Quick Reactions**: Chat with party members directly inside the player or react with floating emojis (❤️, 😂, 😮, 😢, 🔥, 👏, 🍿, 🚀, 💀, 💯).
-- ⠿ **Draggable / Movable Overlay**: Move the reaction and chat bar anywhere on your screen so it never covers subtitles, back buttons, or player controls.
-- 👑 **Host Management & Controls**:
-  - **Transfer Host**: Pass host privileges to any member in the room.
-  - **Mute / Unmute**: Silence disruptive members in the chat.
-  - **Kick**: Remove unwanted participants from the room.
-- 🔗 **Instant 1-Click Invite Links**: Share invite links that bundle your Firebase database URL and room code (`URL#ROOM_CODE`). Friends can join in one click without manually typing server URLs!
-- 📺 **Android & Android TV Support**: Full D-Pad / remote navigation support with focus highlighting.
+> ℹ️ Ultima and the standalone **WatchParty** extension share the same screens. In Ultima, the server defaults to your Ultima Sync database, so you usually don't need to enter it again.
 
 ---
 
-## 🛠️ Step 1: Firebase Database Setup (One-Time Setup)
+## 🌟 Features
 
-WatchParty uses **Firebase Realtime Database** as a free, ultra-low latency, and reliable backend.
+- 🔄 **Live playback sync**: play, pause and seek from the host reach everyone within moments, over a live Firebase connection.
+- 🎬 **Follows the host**: when the host starts a title or switches episodes, guests load the same stream automatically (if they have that extension installed).
+- 💬 **Chat and reactions**: chat with the room and send quick reactions (❤️ 😂 😮 😢 🔥 👏) that float across everyone's screen.
+- ⠿ **Movable in-player bar**: drag the reaction/chat bar anywhere so it never covers subtitles or controls.
+- 👑 **Host tools**: pass host, mute/unmute and kick members.
+- 🔗 **One-tap invites**: invite links carry both the server URL and the room code (`URL#CODE`), so friends join without typing anything else.
+- 📺 **Android TV**: full D-pad / remote navigation with focus highlights.
 
-> [!TIP]
-> If you already created a Firebase database for **Ultima Sync**, you can use the exact same Firebase URL for WatchParty! You don't need to create a second project.
+---
 
-If you don't have a Firebase Realtime Database yet:
+## 🛠️ Step 1: Firebase database (one-time)
 
-1. Go to the [Firebase Console](https://console.firebase.google.com/) and click **Add Project** (e.g., `My-Cloudstream-Party`).
-2. In the left-hand sidebar, navigate to **Build** ➔ **Realtime Database** and click **Create Database**.
-3. Choose a database location near you and click **Next**.
-4. Select **Start in test mode** and click **Enable**.
-5. Go to the **Rules** tab and paste:
+Watch Party uses a free **Firebase Realtime Database**.
+
+> 💡 Already set up **[Ultima Sync](ULTIMA_SYNC_SETUP.md)** with your own database? Use the **same database URL** here; the rules from that guide already allow Watch Party.
+
+Otherwise:
+
+1. Go to the [Firebase Console](https://console.firebase.google.com/) and create a project (e.g. `My-Cloudstream-Party`).
+2. Open **Build** → **Realtime Database** → **Create Database**, pick a location near you and choose **Start in locked mode**.
+3. Open the **Rules** tab, paste the following and click **Publish**:
    ```json
    {
      "rules": {
-       ".read": true,
-       ".write": true
+       "sync": {
+         "$syncKey": {
+           ".read": true,
+           ".write": true
+         }
+       }
      }
    }
    ```
-6. Click **Publish**.
-7. Go to the **Data** tab and copy your reference URL (e.g. `https://my-cloudstream-party-default-rtdb.firebaseio.com/`).
+   Rooms are stored under `/sync/party/…`, so these rules allow Watch Party (and Ultima Sync) while preventing anyone from listing or downloading the whole database.
+   > ❌ Avoid `".read": true, ".write": true` at the top level, which opens your entire database to anyone.
+4. Open the **Data** tab and copy the database URL **exactly as shown**, for example:
+   - `https://my-cloudstream-party-default-rtdb.firebaseio.com/`
+   - `https://my-cloudstream-party-default-rtdb.europe-west1.firebasedatabase.app/`
 
 ---
 
-## ⚙️ Step 2: Configure WatchParty in Cloudstream
+## ⚙️ Step 2: Set up Watch Party in CloudStream
 
-1. Open **Cloudstream**.
-2. Go to **Settings** ➔ **Extensions** ➔ **WatchParty** (or **Ultima**).
-3. Tap **Open Settings** (or the gear icon).
-4. In the dialog:
-   - **Firebase Server URL**: Tap **Set URL** and paste your Firebase Database URL.
-   - **Your Display Name**: Enter the name your friends will see (e.g. `Alex` or `GamerPro`).
+Open Watch Party from any of these:
 
----
+- **Settings** → **Extensions** → **Ultima** → **settings icon** → **Watch Party** (or **WatchParty** → **settings icon** for the standalone extension)
+- the floating **Party** button on the home screen (while you are in a party)
+- the **Party** badge in the player (while you are in a party)
 
-## 👥 How to Use WatchParty
+Then:
 
-### Option A: Hosting a Watch Party (Host)
-
-1. Open Cloudstream and go to **Settings** ➔ **Extensions** ➔ **WatchParty** ➔ **Open Settings**.
-2. Tap **🎉 Create New Room**.
-3. A unique 6-character room code will be generated (e.g., `A7X9K2`).
-4. Tap **Copy Invite** to copy the full invite link (e.g., `https://your-firebase-db.firebaseio.com/#A7X9K2`) or tap **Code** to copy just the code.
-5. Send the link or code to your friends!
-6. Now, browse Cloudstream and start playing any movie or show. 
-   - When you play, pause, or seek, all party members will automatically sync with you!
+1. **Firebase server**: tap **Edit** and paste your database URL.
+2. **Display name**: the name friends will see.
 
 ---
 
-### Option B: Joining a Watch Party (Guest / Member)
+## 👥 Hosting a party
 
-1. Open Cloudstream and go to **Settings** ➔ **Extensions** ➔ **WatchParty** ➔ **Open Settings**.
-2. In the **Code or Invite Link** input box, paste the invite link or type the room code provided by the host.
-   > [!NOTE]
-   > Pasting a full invite link (`https://db-url.firebaseio.com/#CODE`) will automatically configure your Firebase URL and join the room instantly!
+1. Open **Watch Party** and tap **Create new room**.
+2. You get a **6-digit room code** (e.g. `482913`), shown on the room card.
+3. Tap **Copy invite** for the full link (e.g. `https://your-db…firebaseio.com#482913`) or **Code** for just the number, and send it to your friends.
+4. Start playing anything in CloudStream. Play, pause and seek are mirrored to everyone, and guests follow when you change episodes.
+
+While hosting, the room screen shows:
+
+- **Party chat**: opens the chat.
+- **Now playing**: the title, episode, extension and a progress bar, plus **Jump to video** if you left the player.
+- **In the room**: everyone with a green (watching) or grey (in the app) dot, and host controls (see below).
+- **Leave party**.
+
+---
+
+## 🙋 Joining a party
+
+1. Open **Watch Party**.
+2. Paste the **invite link** (or type the **room code**) into **Room code or invite link**.
+   - A full invite link sets the server for you, so you can skip Step 2's server setting.
+   - Links in the form `CODE@URL` and `URL?party=CODE` also work.
 3. Tap **Join**.
-4. If the host is already playing a video, your app will prompt or automatically open the player and synchronize playback.
+4. If the host is already watching, the same title opens for you and playback syncs. If you are missing the host's extension, you'll be told which one to install.
 
 ---
 
-## 🎮 In-Player Controls & Overlay
+## 🎮 In the player
 
-Once you enter video playback while in an active party:
+While you are in a party:
 
-- **Party Badge (Top-Right)**:
-  - Displays `🔴 Party (X) • HostName`.
-  - Tap or click the badge to view room details, copy the invite link, view members, or leave the room.
-- **Reaction & Chat Bar**:
-  - **Drag Handle (`⠿`)**: Press and drag to move the bar anywhere on your screen. Your preferred position is saved!
-  - **💬 Chat**: Tap to open the live party chat window.
-  - **Quick Emoji Reactions**: Tap any emoji (❤️, 😂, 😮, 🍿, etc.) to trigger an animated floating reaction across all members' screens in real time.
-- **Zero Overlay When Not in Party**:
-  - When you are not in an active party room, no overlay or button is added to your player, ensuring a clean, distraction-free viewing experience.
+- **Party badge (top-right)**: shows the room and host. Tap it to open the party screen (invite, members, host tools, leave).
+- **Reaction & chat bar**:
+  - **⠿ handle**: drag the bar anywhere; its position is remembered.
+  - **💬 Chat**: opens the party chat.
+  - **Emoji buttons**: send a floating reaction to everyone.
+- When you are not in a party, nothing is added to the player.
 
 ---
 
-## 👑 Host Moderation Tools
+## 💬 Chat
 
-If you are the Host of the room, you have extra moderation controls available from the **Party Menu** (tap the top-right Party badge or open WatchParty settings):
-
-- **Mute / Unmute**: Tap **Mute** next to a participant to prevent them from sending chat messages or spamming emojis.
-- **Kick**: Tap **Kick** to remove a user from the room.
-- **Transfer Host**: Tap **Host** next to a member to transfer ownership of the room to them.
+- Messages show the sender's name (the host is marked 👑) and time; your own messages appear on the right.
+- Tap a quick reaction or type a message and tap **Send**.
+- If the host mutes you, a banner says so and sending is disabled.
 
 ---
 
-## 💡 Important Requirements & Tips
+## 👑 Host tools
 
-1. **Same Content Provider / Extension**:
-   - For guests to automatically load and stream the same video, guests must have the same provider/extension installed as the host (e.g., SuperStream, Sorastream, Ultima, etc.).
-   - If a guest does not have the extension installed, a toast message will notify them: *"Host started 'Movie Title' on 'ProviderName'. Please install 'ProviderName'."*
-2. **Network Latency & Buffering**:
-   - The sync engine continuously ensures all participants stay within ±2.5 seconds of the host. If a guest falls behind due to network buffering, the player will automatically seek forward once buffering finishes.
-3. **Leaving the Party**:
-   - To leave, open the Watch Party dialog and tap **Leave Party**.
-   - If the host leaves or closes the player, guest players are notified.
+In the party screen's **In the room** list, next to each member:
+
+- **Mute / Unmute**: stop someone from chatting and reacting.
+- **Host**: hand host control to that member.
+- **Kick**: remove them from the room.
+
+---
+
+## 💡 Tips & requirements
+
+1. **Same extension**: guests need the extension the host is watching on (e.g. StreamPlay). Otherwise they see *"Host started 'Title' on 'Extension'. Please install 'Extension'."*
+2. **Staying in sync**: guests are kept within about ±2.5 seconds of the host; after buffering, the player catches up automatically.
+3. **Leaving**: open the party screen and tap **Leave party**. If the host leaves the player, guests are notified.
+4. **Privacy**: anyone with the room code and your database URL can join, so share invites only with people you trust and create a new room for each session.
