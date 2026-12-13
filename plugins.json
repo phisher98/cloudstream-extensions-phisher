@@ -1875,6 +1875,26 @@
         "fileHash": "sha256-84df81ddbd60e63df6a7b026510fb1f5ceb0a605a490c7a6529ba3834b178ea1"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Vistaar.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Vistaar",
+        "internalName": "Vistaar",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Jio TV channels (sign in with your own number to unlock your plan's channels) plus free live channels from iptv-org",
+        "fileSize": 256118,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "hi",
+        "tvTypes": [
+            "Live"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Vistaar.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-6d1999d98cbaecbf90e91f9cfcea9c848650d6bd72b8ccd58bc00b339d88136b"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
         "status": 1,
         "version": 5,
