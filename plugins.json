@@ -305,14 +305,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "AniPm",
         "internalName": "AniPm",
         "authors": [
             "Phisher98"
         ],
         "description": "AniPm - Watch Anime Online Free",
-        "fileSize": 255754,
+        "fileSize": 257278,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -322,7 +322,7 @@
         ],
         "iconUrl": "https://a.favicon.im/ani.pm?larger=true",
         "apiVersion": 1,
-        "fileHash": "sha256-bb3c354e12f5a4e93d193d8b0119593124756db0608c5df7ecd0b15264c23371"
+        "fileHash": "sha256-c868b13a24d98ff46c3f321f56f1feda8682192aac2ebd4dc145fe967da140cd"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3",
@@ -1567,7 +1567,7 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 749,
+        "version": 750,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -1575,7 +1575,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2371359,
+        "fileSize": 2372817,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1588,7 +1588,7 @@
         ],
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-1ad52bd2e8816dc59e923de091019caa38d6971094b121b78381aae091dba707"
+        "fileHash": "sha256-49031ad90b9ffe8dcf90a50b1d004541428f8012c6868bd50ff391dd656e9a77"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
