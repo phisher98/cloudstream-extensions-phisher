@@ -203,7 +203,7 @@
             "Phisher98"
         ],
         "description": "Anime and Movies includes (Donghuaword)",
-        "fileSize": 196417,
+        "fileSize": 200482,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "zh",
         "tvTypes": [
@@ -212,7 +212,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-8c39532a12c4469bbd3649fc2462f68e0a16839f3ef5875c0c7d50a6014c1675"
+        "fileHash": "sha256-53ed29ed5511a4ae45b653625ae37d6e0dbf59cec2457e8b0981841611897a62"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
@@ -623,13 +623,13 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
         "status": 1,
-        "version": 19,
+        "version": 20,
         "name": "Fibwatch",
         "internalName": "Fibwatch",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 233674,
+        "fileSize": 234174,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "bn",
         "tvTypes": [
@@ -638,7 +638,7 @@
         ],
         "iconUrl": "https://f.pondit.xyz/fibwatch-logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-1ca44928ffcb54f57c5ed0fd5fa84631cf9d509831fe0ffdb58c9143e3130109"
+        "fileHash": "sha256-671a3b8c5b2c3ec4614f37138943b0f63862d59768c5e6ecba952008097d438d"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3",
@@ -1567,7 +1567,7 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 754,
+        "version": 760,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -1575,7 +1575,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2372605,
+        "fileSize": 2415020,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1588,7 +1588,7 @@
         ],
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-e1750877284430c0eaa085a24a249d8c5413fd785b26e77c007d2b903a53da90"
+        "fileHash": "sha256-1ab0f02e6fe73de9dc08eaeb8420658d823ec350e621e1549746e529028a6ccc"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
