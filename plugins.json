@@ -67,14 +67,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniKoto.cs3",
         "status": 1,
-        "version": 8,
+        "version": 9,
         "name": "AniKoto",
         "internalName": "AniKoto",
         "authors": [
             "phisher98"
         ],
         "description": "AniKoto",
-        "fileSize": 230875,
+        "fileSize": 230277,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -83,7 +83,7 @@
         ],
         "iconUrl": "https://anikototv.bz/AnikotoTheme/assets/images/favicon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ba5aeea7a12584cfe4a228df0b4003b0d1f0b7bd0b42da22b96c882868de761e"
+        "fileHash": "sha256-1d11c2af143be71843efaff7adf5bff647f3f5bc36dde733ddd51dfa95b54363"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
@@ -279,6 +279,30 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.ac&sz=%size%",
         "apiVersion": 1,
         "fileHash": "sha256-aba5de3799931d65c37b6ef4c0af79c829a1d00fd446eaee624f31507f1e14a7"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "AnimeSubs",
+        "internalName": "AnimeSubs",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Automatically loads styled soft ASS anime subtitles (signs, songs, typesetting & full dialogue in multiple languages) from TsukiHime & AnimeTosho across all CloudStream extensions without modifying their code, plus adds Anime ASS search to Load from Internet.",
+        "fileSize": 263151,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA",
+            "TvSeries",
+            "Movie"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animesubs.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-160c36c0c36ed068feb6b2c269f462057c41857b24f55f9b33177a0bdaeca8b2"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
