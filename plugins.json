@@ -1589,6 +1589,25 @@
         "fileHash": "sha256-987b265e6e62239e8ce11be219517e56da66ae8077bf5bb82cac770cd38ea014"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "StreamBoost",
+        "internalName": "StreamBoost",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Multi-threaded direct stream accelerator for CloudStream's player to speed up 4K and HLS playback.",
+        "fileSize": 295596,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "tvTypes": [
+            "Others"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamboost.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-a33ee1cd5ef20c2f6c0416858b02e342e3b74c08a5f82ad46eb2f674a63ca411"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
         "version": 762,
