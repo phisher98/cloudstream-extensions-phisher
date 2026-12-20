@@ -217,14 +217,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
         "status": 1,
-        "version": 15,
+        "version": 16,
         "name": "Animenosub",
         "internalName": "Animenosub",
         "authors": [
             "Phisher98"
         ],
         "description": "Anime and Movies",
-        "fileSize": 212092,
+        "fileSize": 221638,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -234,7 +234,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-023b6d19624732280900b65c50e823cdbb2da006d182aeeec2e1f4f3f63a3708"
+        "fileHash": "sha256-d37d241b9ab0589ab3fe3924499abee0c37dfa507f0c1ae12a2ab24ce1f86e41"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
