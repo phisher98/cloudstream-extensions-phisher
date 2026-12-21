@@ -1159,6 +1159,27 @@
         "fileHash": "sha256-d23c8365b83e0d9cad8655566a65a78ae78d7a10a410ce9fc1de73fe29cba34d"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Motchill",
+        "internalName": "Motchill",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Motchill - Vietnamese movies & TV series (Vietsub, Thuy\u1ebft Minh)",
+        "fileSize": 232068,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "vi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=motchilly.shop&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-f80cb5fd3d99eb8c01c1b20f8d5ce64ec91da8e2405004990b2d5f3a9461b7f1"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
         "status": 1,
         "version": 2,
@@ -1585,6 +1606,27 @@
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ringz.png",
         "apiVersion": 1,
         "fileHash": "sha256-9e4e31be10ae35bc65245382653460f89cc2766a9fa6d2b13e867eb4d33772be"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RoPhim.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "RoPhim",
+        "internalName": "RoPhim",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "RoPhim - Vietnamese movies & TV series (Vietsub, Thuy\u1ebft Minh)",
+        "fileSize": 218699,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "vi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-1700c2a8ca032e6d1a81beea5207719b60c1783ece13e49a09a8e42794dcb6a0"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
