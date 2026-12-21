@@ -1161,14 +1161,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "MovieBlast",
         "internalName": "MovieBlast",
         "authors": [
             "Phisher98"
         ],
         "description": "MovieBlast App",
-        "fileSize": 196245,
+        "fileSize": 197307,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "te",
         "tvTypes": [
@@ -1177,7 +1177,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png",
         "apiVersion": 1,
-        "fileHash": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936"
+        "fileHash": "sha256-22a69b89ff3a87773594e1debd3554e78933a3383ff48b2757364dbab24a9ad3"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
