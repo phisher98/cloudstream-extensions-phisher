@@ -479,6 +479,27 @@
         "fileHash": "sha256-c21fc04130c230de289ea6e7fe523e063cac28341c532ccfb950f2df2f4b0ef8"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "BlogDePelis",
+        "internalName": "BlogDePelis",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Blog de Pelis - Pel\u00edculas, series y anime en espa\u00f1ol",
+        "fileSize": 218643,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "es",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "apiVersion": 1,
+        "fileHash": "sha256-af1a4f7124ebd4ae2a5523bace3ae1ed5baccb2d513b945593c52f1889620169"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3",
         "status": 1,
         "version": 6,
