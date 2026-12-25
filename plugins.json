@@ -500,6 +500,29 @@
         "fileHash": "sha256-065555916857b56b293a02401a837c41d2c8df68ba190e0ce1345bfe67da83d2"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Bollyflix.cs3",
+        "status": 1,
+        "version": 35,
+        "name": "Bollyflix",
+        "internalName": "Bollyflix",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Movies and Series upto 4K",
+        "fileSize": 239167,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "hi",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama",
+            "Anime"
+        ],
+        "iconUrl": "https://a.favicon.im/new.bollyflix.ng?larger=true",
+        "apiVersion": 1,
+        "fileHash": "sha256-fc6a07c4ad8315532fb45856031a180eed02d067acd38bfbfc1898e4daaf9f7d"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3",
         "status": 1,
         "version": 6,
@@ -1501,6 +1524,28 @@
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww21.pencurimovie.sbs&size=%size%",
         "apiVersion": 1,
         "fileHash": "sha256-06d2d55a6c00af7c05b4ff831c4951ca5caeb911dbaee95cfb83f9726251d5dd"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PhimVietSubs.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "PhimVietSubs",
+        "internalName": "PhimVietSubs",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "PhimVietSubs - Vietnamese movies, series & anime (Vietsub, Thuy\u1ebft Minh)",
+        "fileSize": 244136,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "vi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://phimvietsubs.lol/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-31dae3a28fab3e208021aac01f8b8167b046a838ea38e4401faf7f23adc015f2"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pinoymoviepedia.cs3",
