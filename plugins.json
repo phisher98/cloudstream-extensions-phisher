@@ -17,7 +17,7 @@
             "TvSeries",
             "Cartoon"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AllMovieLandProvider.png",
         "apiVersion": 1,
         "fileHash": "sha256-68e503a462943a6baf79140d5741ec0c72f0a23d07572c3d3e6d5295c4b9420e"
     },
@@ -60,7 +60,7 @@
             "Anime",
             "OVA"
         ],
-        "iconUrl": "https://a.favicon.im/anikage.cc?larger=true",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Anikage.png",
         "apiVersion": 1,
         "fileHash": "sha256-babce0867f2fa70e5691303a7ed2715c62b327c7a1535b4982c3505854b4a420"
     },
@@ -81,7 +81,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "iconUrl": "https://anikototv.bz/AnikotoTheme/assets/images/favicon.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AniKoto.png",
         "apiVersion": 1,
         "fileHash": "sha256-688ee77d6cf1ff839cb209dbf0b516fac5568fc0a8e22c4bf0f4ba50dfdae082"
     },
@@ -167,7 +167,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://animedekho.tv/wp-content/uploads/2026/10/AnimeDekho-Logo.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AnimeDekhoProvider.png",
         "apiVersion": 1,
         "fileHash": "sha256-d9a01f6bc40baf3d62e37db121216bfb8ac3e5591fdde15c97816aa51ba45a41"
     },
@@ -189,7 +189,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=animedubhindi.cc&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animedubhindi.png",
         "apiVersion": 1,
         "fileHash": "sha256-84a580c817503856e35b195bdf6a9c86cccada4dc9297b123291429ed8f0cbd9"
     },
@@ -210,7 +210,7 @@
             "AnimeMovie",
             "Anime"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animekhor.webp",
         "apiVersion": 1,
         "fileHash": "sha256-7cbeadeb3ca9f5e810adefee4152e0f633bbb5dfcc65c9f2e6b704ff6d444d2d"
     },
@@ -232,7 +232,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animenosub.png",
         "apiVersion": 1,
         "fileHash": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8"
     },
@@ -276,7 +276,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.ac&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animesalt.png",
         "apiVersion": 1,
         "fileHash": "sha256-ef48c2eb72dc0eb14447e2c578ed04005804d67f29c32419b9e91e79a385e3a5"
     },
@@ -322,7 +322,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://a.favicon.im/animexin.dev?larger=true",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animexin.png",
         "apiVersion": 1,
         "fileHash": "sha256-b2bb718d4a405dc37e3c02d00bd2542feaa28262497e2541084cb6bcbf8b2d76"
     },
@@ -344,7 +344,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "iconUrl": "https://a.favicon.im/ani.pm?larger=true",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AniPm.png",
         "apiVersion": 1,
         "fileHash": "sha256-e630fb4deb225be1519298dea895d208404153f5824b571c813d98f5810de25a"
     },
@@ -366,7 +366,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "iconUrl": "https://a.favicon.im/anisnatch.to?larger=true",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AniSnatch.png",
         "apiVersion": 1,
         "fileHash": "sha256-06a946a4b2ec1dacf2e9fac312624a7d054fb972fdf10c31b117d269aca17238"
     },
@@ -390,7 +390,7 @@
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AniVortex.webp",
         "apiVersion": 1,
         "fileHash": "sha256-70d185357da37694833e8265846c39e14526278507fbb388ce13852ba95a6269"
     },
@@ -412,7 +412,7 @@
             "Anime",
             "OVA"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=aniworld.to&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/aniworld.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-d667c747bf86e23e5e812cb41bea07e228f90c377f6e4ce689e6453e347b62ed"
     },
@@ -453,7 +453,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=banglaplex.click&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/BanglaPlex.png",
         "apiVersion": 1,
         "fileHash": "sha256-79b11d8524ef09dc22bbd074d4cf71bcb4f1c34060fd4df175df870a91a8662b"
     },
@@ -475,6 +475,7 @@
             "TvSeries",
             "Anime"
         ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/BapPhim.png",
         "apiVersion": 1,
         "fileHash": "sha256-bc35c138c5988f213dbbe2b33d25051ca2cbd0a9fff37faaf93fa08dc9942bdf"
     },
@@ -496,6 +497,7 @@
             "TvSeries",
             "Anime"
         ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/BlogDePelis.png",
         "apiVersion": 1,
         "fileHash": "sha256-5e66ccb90aba1a9ecbd62557f4dce063a9536097f8c3993df47077c12159738e"
     },
@@ -518,7 +520,7 @@
             "AsianDrama",
             "Anime"
         ],
-        "iconUrl": "https://a.favicon.im/new.bollyflix.ng?larger=true",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
         "apiVersion": 1,
         "fileHash": "sha256-882ae54625bf9cd98b6fca2916353578515ba5eec889712cf95f130fcc37e2dc"
     },
@@ -537,6 +539,7 @@
         "tvTypes": [
             "Others"
         ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ByeDPI.png",
         "apiVersion": 1,
         "fileHash": "sha256-18ae3229860924dfd345ebac707320f74220e1dc837a8470b70df3a6ccdbf83b"
     },
@@ -557,7 +560,7 @@
             "AnimeMovie",
             "Anime"
         ],
-        "iconUrl": "https://chikianimation.com/wp-content/uploads/2026/03/logo.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Chikianimation.webp",
         "apiVersion": 1,
         "fileHash": "sha256-f1f7ad4bfb0ce8df102298d38acf8cd595cd9ec07f1a3a70b0897ae3cdc5791e"
     },
@@ -600,7 +603,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=cinemacity.cc&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemacity.png",
         "apiVersion": 1,
         "fileHash": "sha256-d315878d1c2f1294af663545236dd42e4f58fb9a0ff2f695dc55d04ff8f236c7"
     },
@@ -642,7 +645,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.desicinemas.si&size=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Desicinemas.png",
         "apiVersion": 1,
         "fileHash": "sha256-161e481a9b9f159bb0251df12d8368da2d5dda20c5ac86605d8f93aac2e99c24"
     },
@@ -662,7 +665,7 @@
         "tvTypes": [
             "Anime"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Donghuastream.png",
         "apiVersion": 1,
         "fileHash": "sha256-7f3cd047ae11831556c4e8569d2f3bfc5b6eacca219a004446f133048c5543c6"
     },
@@ -684,7 +687,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dorabash.in&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/DoraBash.png",
         "apiVersion": 1,
         "fileHash": "sha256-a167068a550a64f2871d926eba393d417b2adb6a9f7c2d123c779131ee9e33da"
     },
@@ -725,7 +728,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://f.pondit.xyz/fibwatch-logo.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Fibwatch.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-6ba02d9188107a530b85ede9fc8f3236a2ed4ed2114d90e3d6257e70bb4f6215"
     },
@@ -746,7 +749,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://fiml4k.fun/apple-touch-icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Film4K.png",
         "apiVersion": 1,
         "fileHash": "sha256-c4159129be142aadc380b73b1e3de831be1918b55ff592dd8a4f29b28f4d9d50"
     },
@@ -768,7 +771,7 @@
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://i.ibb.co/SwQRhsn/20241016-074942.jpg",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Fivemovierulz.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-aa1c2a0b57f5d18cbdcfd03990088e7fc4d85d7b44adfe65b59cf1f9bf7b27e4"
     },
@@ -810,7 +813,7 @@
         "tvTypes": [
             "Others"
         ],
-        "iconUrl": "https://a.favicon.im/goldenaudiobooks.com?larger=true",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/GoldenAudiobooks.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-a00199aa944a9d77d04e27a58f7f8e1a8d2bd4e45d2243feb3eba7c277f2ad12"
     },
@@ -831,7 +834,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=goojara.to/&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Goojara.png",
         "apiVersion": 1,
         "fileHash": "sha256-c7e5ef1466ee19285e1f53c9d7a557f018635c38d6f91370ab060c57c2ee8af2"
     },
@@ -853,7 +856,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=gotaku.to&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Gotaku.png",
         "apiVersion": 1,
         "fileHash": "sha256-2183bef9fc7ee88c2baadfcca1214395a49e7277c7c44d6808df9906fb15e236"
     },
@@ -915,7 +918,7 @@
             "Anime",
             "OVA"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hianime.png",
         "apiVersion": 1,
         "fileHash": "sha256-2282db0bbb818794f0dfd8acb96648dbcca04fc0a7be7481770caec8152dac5e"
     },
@@ -1048,7 +1051,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://kartoons.me/logo.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Kartoons.png",
         "apiVersion": 1,
         "fileHash": "sha256-a2d745fd2d031854c4452ede26c7d9f6395708a5daf27af02495a099c45aeda4"
     },
@@ -1092,7 +1095,7 @@
             "Anime",
             "AsianDrama"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=kimeraweb.com&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Kimera.png",
         "apiVersion": 1,
         "fileHash": "sha256-9b63d8e8f157ba1ded194d3c4280991d8ae68570963cb891b8e58e1a3d86d5fb"
     },
@@ -1114,7 +1117,7 @@
             "Anime",
             "Movie"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.co&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/KisskhProvider.png",
         "apiVersion": 1,
         "fileHash": "sha256-0d67d9332e851268caa8eee70c3539bad2949e91d43e460f39fcd5ddf5422a0e"
     },
@@ -1136,7 +1139,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "iconUrl": "https://latanime.org/img/logito.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Latanime.png",
         "apiVersion": 1,
         "fileHash": "sha256-e5c97a6de1c2c66cec0f147dc720d4ae64d7b04e757435ef4f9b74f6dc2e1019"
     },
@@ -1157,7 +1160,7 @@
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=d21.team&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/LayarKacaProvider.png",
         "apiVersion": 1,
         "fileHash": "sha256-0f5e26c416da72f93fc73b2425333ee5d638b96fcc981190e17a97bc586bb508"
     },
@@ -1178,7 +1181,7 @@
             "Music",
             "Movie"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MassTamilanProvider/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MassTamilanProvider.png",
         "apiVersion": 1,
         "fileHash": "sha256-8f52beafa70702df5435763f8d7abbe09a98c01320401293f443d22385eb6df0"
     },
@@ -1240,7 +1243,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=motchilly.shop&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Motchill.png",
         "apiVersion": 1,
         "fileHash": "sha256-56843160127312cf5599c0bd7d67bb935a3fbee72cef7a249ce4c6b268b192c6"
     },
@@ -1304,7 +1307,7 @@
             "TvSeries",
             "Anime"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=movienestbd.best&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MovieNestBD.png",
         "apiVersion": 1,
         "fileHash": "sha256-c582dcbd0964e945550b7bc683c95996ed6cf19ab80586ab8f9d3e10779f79db"
     },
@@ -1395,7 +1398,7 @@
             "TvSeries",
             "Anime"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MultiMoviesProvider/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MultiMoviesProvider.png",
         "apiVersion": 1,
         "fileHash": "sha256-ab25cb77ff663b28cc45ed8792a5c9844a37bb32de73919466c437a5c2de551b"
     },
@@ -1416,7 +1419,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://cdn.bcdn.zip/wp-content/uploads/2017/04/nc-header-responsive.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netcinez.png",
         "apiVersion": 1,
         "fileHash": "sha256-6e95496a2bcfb2c20fd1f38dd000eeb7150f1c5f8a0927d7fad141f3c6385e46"
     },
@@ -1437,7 +1440,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://www.obejrzyj.to/favicon/icon-512x512.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ObejrzyjTo.png",
         "apiVersion": 1,
         "fileHash": "sha256-fbad602c13a5946b30b86556b14189abb1fc2c2b430253b96e090bf1c329c926"
     },
@@ -1459,7 +1462,7 @@
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://ani.ohli24.com/img/logo@2x.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/OHLI24.png",
         "apiVersion": 1,
         "fileHash": "sha256-d40a66c63036beafb5785a11a2c7384deb40bd3ab3516283ea9c0eb07f1b92ac"
     },
@@ -1500,7 +1503,7 @@
             "AsianDrama",
             "TvSeries"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/OneTouchTV.png",
         "apiVersion": 1,
         "fileHash": "sha256-83b7070f2730c9eadd6e74a312e73e1b4558de7d845515f6b9ef0b462290a814"
     },
@@ -1521,7 +1524,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww21.pencurimovie.sbs&size=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Pencurimovie.png",
         "apiVersion": 1,
         "fileHash": "sha256-44f3552fd3abe8266463a6281c1a04850b7bcf9e6ba7c9a345081f28203258a2"
     },
@@ -1543,7 +1546,7 @@
             "TvSeries",
             "Anime"
         ],
-        "iconUrl": "https://phimvietsubs.lol/favicon.ico",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/PhimVietSubs.png",
         "apiVersion": 1,
         "fileHash": "sha256-77878f3aacd6e5804b5ac6ae192736b253378163fbed5807916b465c1eb8a807"
     },
@@ -1564,7 +1567,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pinoymoviepedia.ru&size=16",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Pinoymoviepedia.png",
         "apiVersion": 1,
         "fileHash": "sha256-32473c1eb4de5e57ec0c1e947b292ed2f8d7e1f7f4100b8eeabb6e623dc9b0f5"
     },
@@ -1607,7 +1610,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww192.pencurimoviesubmalay.motorcycles&size=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Pmsm.png",
         "apiVersion": 1,
         "fileHash": "sha256-4ad351a08504576ed9f20a9b694f600b9ac5b4bba632fcf41fb77686ae9b2480"
     },
@@ -1627,7 +1630,7 @@
         "tvTypes": [
             "Live"
         ],
-        "iconUrl": "https://www.thestatesman.com/wp-content/uploads/2021/05/fancode.jpg",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/PublicSportsIPTV.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-19e6690668340bda14c0e4b428a88a68cc313b3bc6958e18b412fbf1a454ba74"
     },
@@ -1647,7 +1650,7 @@
         "tvTypes": [
             "Live"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/QuickIPTV.png",
         "apiVersion": 1,
         "fileHash": "sha256-0b5b504ca2c9d146b9c6e4ee7c0a3b2fc6b9c920ad0b571d65941241b32ba8ed"
     },
@@ -1668,6 +1671,7 @@
             "Anime",
             "OVA"
         ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Reanime.png",
         "apiVersion": 1,
         "fileHash": "sha256-cdd4bf9b08389982561810a40b274cfc6fc8070f9b8a9f95c1bd8d0f303e6657"
     },
@@ -1710,7 +1714,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/RoPhim.png",
         "apiVersion": 1,
         "fileHash": "sha256-e6e2414579a70f73fb208cbf78d0d6aec7f426981a124b93dcb2538359f39e13"
     },
@@ -1733,7 +1737,7 @@
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://miro.medium.com/v2/1*DyU8bmnyyEiJbFROEXO2VA.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ShowBox.png",
         "apiVersion": 1,
         "fileHash": "sha256-8e76cb76aefac857343abc5daa925488e69a346fa1bcf54b410388fdbc655bca"
     },
@@ -1778,7 +1782,7 @@
             "Cartoon",
             "AnimeMovie"
         ],
-        "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
         "apiVersion": 1,
         "fileHash": "sha256-ba0a8045ea4172579081ad0cdfb3498e137854e88254acc1195d37cf268b9a68"
     },
@@ -1800,7 +1804,7 @@
             "Movie",
             "Torrent"
         ],
-        "iconUrl": "https://files.catbox.moe/ol63rm.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/StremioAddon.png",
         "apiVersion": 1,
         "fileHash": "sha256-3576eb6749a39eba57f244bcfeb5d881ae57ffda7ef45eb1ebf735b7604a3b72"
     },
@@ -1821,7 +1825,7 @@
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/hexated/cloudstream-extensions-hexated/master/StremioX/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/StremioX.png",
         "apiVersion": 1,
         "fileHash": "sha256-70ab380b3608342b1b287f0854b2579036ee63ed5e0305a25ff97e050ee745fa"
     },
@@ -1866,7 +1870,7 @@
         "tvTypes": [
             "Movie"
         ],
-        "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/TamilMV.png",
         "apiVersion": 1,
         "fileHash": "sha256-8978aeaa0e6bd4acef4d95aec4f43f59902ecdfe48ac18852400244f009f4fff"
     },
@@ -1888,7 +1892,7 @@
             "Anime",
             "Cartoon"
         ],
-        "iconUrl": "https://toonhub4u.live/wp-content/uploads/2024/02/cropped-cropped-TOONHUB4U-192x192.jpg",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ToonHub.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458"
     },
@@ -1932,7 +1936,7 @@
         "tvTypes": [
             "Cartoon"
         ],
-        "iconUrl": "https://www.toontales.net/icon-512.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ToonTales.png",
         "apiVersion": 1,
         "fileHash": "sha256-3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86"
     },
@@ -1952,7 +1956,7 @@
         "tvTypes": [
             "Cartoon"
         ],
-        "iconUrl": "https://www.topcartoons.tv/img/logo.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Topcartoons.png",
         "apiVersion": 1,
         "fileHash": "sha256-4c07680c14a2cd0bdd4872099649b01c799a6ad88d61d5ec60c678c9e619fd65"
     },
@@ -1973,7 +1977,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://www.topstreamfilm.live/templates/topstreamfilm/images/logo-1.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Topstreamfilm.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-df0faa04d58363fd78e801e1639049159c6a2b3cfb735c3f58932a3c7c591a2c"
     },
@@ -1997,7 +2001,7 @@
             "TvSeries",
             "Anime"
         ],
-        "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/TorraStream.png",
         "apiVersion": 1,
         "fileHash": "sha256-54788118ce1ba3437f29ea4ad888fce734694867cfc94787aa6806f6601aae3f"
     },
@@ -2018,7 +2022,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/UHDmoviesProvider.png",
         "apiVersion": 1,
         "fileHash": "sha256-50c52e1296676bc1187cbc7f63ddd6cdadec85eae3ae02157997cfc04235a8a6"
     },
@@ -2127,7 +2131,7 @@
             "Cartoon",
             "AnimeMovie"
         ],
-        "iconUrl": "https://huh.xdmovies.wtf/assets/logo1.png",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/XDMovies.png",
         "apiVersion": 1,
         "fileHash": "sha256-96161f864fe46667490b9d68801119d860cba5be20dc2f397fe871e58eb29c20"
     },
@@ -2149,7 +2153,7 @@
             "Movie",
             "Anime"
         ],
-        "iconUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/XonProvider.webp",
         "apiVersion": 1,
         "fileHash": "sha256-3a56d1bbf6355d1c6237e653223d6879664f615f0076aa27fab6f7e337a4166c"
     },
@@ -2189,7 +2193,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "iconUrl": "https://zdkserials.site/wp-content/uploads/2026/03/cropped-ZD-1-1-192x192.jpg",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ZDKSerials.jpg",
         "apiVersion": 1,
         "fileHash": "sha256-c6ada3fbfdbc6359d2d1b2e86d1d41805e7e5fae54f6cd988ee8e0ebe57d7026"
     },
