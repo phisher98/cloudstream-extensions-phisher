@@ -2025,14 +2025,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
         "status": 2,
-        "version": 79,
+        "version": 80,
         "name": "Ultima",
         "internalName": "Ultima",
         "authors": [
             "RowdyRushya,Phisher98"
         ],
         "description": "The ultimate all-in-one home screen: mix sections from all your extensions, smart rows (Trending Everywhere, Fresh, Surprise Me), unified ranked search, section health, cloud sync and watch party",
-        "fileSize": 656670,
+        "fileSize": 662280,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -2040,7 +2040,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ultima.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-15e17731a053f5094e43b9603578b3b26d92f8981628ee84c887419263a48aad"
+        "fileHash": "sha256-66306332bae9a3d1fd5cd1090e84f7657e2c6acfad91fc73558b8ac5edff983f"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/VegaMovies.cs3",
