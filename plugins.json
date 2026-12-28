@@ -1832,14 +1832,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
         "status": 1,
-        "version": 16,
+        "version": 17,
         "name": "SubMaster",
         "internalName": "SubMaster",
         "authors": [
             "Phisher98"
         ],
-        "description": "SubMaster fetches native subtitles from OpenSubtitles v3, Gestdown (TV), YTS-Subs (Movies), Subf2m, and optional Wyzie/SubDL keys across all extensions \u2014 auto-detects app language with zero API key needed.",
-        "fileSize": 362251,
+        "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls \u2014 no API key required.",
+        "fileSize": 435818,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1853,7 +1853,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
         "apiVersion": 1,
-        "fileHash": "sha256-7f542a56e7586d8005b02e0569df0a528d65e323a17c6941c1da6b5fd3647fe6"
+        "fileHash": "sha256-777d536bc543035e59d88b6c14533d6781b8dc0fd1310d4db14b24248361aa22"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
