@@ -1832,14 +1832,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
         "status": 1,
-        "version": 6,
+        "version": 14,
         "name": "SubMaster",
         "internalName": "SubMaster",
         "authors": [
             "Phisher98"
         ],
-        "description": "SubMaster adds native OpenSubtitles v3, SubSource, and AI-translated subtitle tracks side by side across all extensions \u2014 auto-detects app language with zero API key needed.",
-        "fileSize": 392989,
+        "description": "SubMaster fetches native subtitles from OpenSubtitles v3, Gestdown (TV), YTS-Subs (Movies), Subf2m, and optional Wyzie/SubDL keys across all extensions \u2014 auto-detects app language with zero API key needed.",
+        "fileSize": 360001,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1853,7 +1853,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
         "apiVersion": 1,
-        "fileHash": "sha256-183aa3fa0a6cb7d943d5da8a0df293e6c2d300663beca1079450e9e2ffe64c33"
+        "fileHash": "sha256-a455bd75fe73c4c773d6294f7ca7b64ddf3ac68e7c60729aa3fe1ad47fd14568"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
