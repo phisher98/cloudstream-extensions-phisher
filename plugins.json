@@ -460,14 +460,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BapPhim.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "BapPhim",
         "internalName": "BapPhim",
         "authors": [
             "Phisher98"
         ],
         "description": "B\u1eafp Phim - Vietnamese movies, series & anime (4K, Vietsub, Thuy\u1ebft Minh)",
-        "fileSize": 245200,
+        "fileSize": 251113,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "vi",
         "tvTypes": [
@@ -477,7 +477,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/BapPhim.png",
         "apiVersion": 1,
-        "fileHash": "sha256-bc35c138c5988f213dbbe2b33d25051ca2cbd0a9fff37faaf93fa08dc9942bdf"
+        "fileHash": "sha256-79095449cd9674f29755733bac15d0eed290084b51dfb76c5147a4ab92b8ff46"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
