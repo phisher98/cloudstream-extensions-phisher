@@ -1763,7 +1763,7 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 780,
+        "version": 781,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -1771,7 +1771,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2596949,
+        "fileSize": 2684759,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1784,7 +1784,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-80a747f8584cc6a75ffa2143d8b2b4169daca98907cfa1b1935665d3321ad81b"
+        "fileHash": "sha256-8f99d7a33f94f9b777625da22ad92376b975595a9e340605d00b3fea80d605a5"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
