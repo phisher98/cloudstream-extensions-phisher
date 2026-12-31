@@ -1763,7 +1763,7 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 781,
+        "version": 782,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -1771,7 +1771,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2684759,
+        "fileSize": 2686993,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1784,7 +1784,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-8f99d7a33f94f9b777625da22ad92376b975595a9e340605d00b3fea80d605a5"
+        "fileHash": "sha256-5cf688a20d6cbb66c5035b707ef7360f5d1814fe2e66d6360302cbd2887a9552"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
@@ -1832,14 +1832,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
         "status": 1,
-        "version": 19,
+        "version": 21,
         "name": "SubMaster",
         "internalName": "SubMaster",
         "authors": [
             "Phisher98"
         ],
         "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls \u2014 no API key required.",
-        "fileSize": 454884,
+        "fileSize": 457090,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1853,7 +1853,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
         "apiVersion": 1,
-        "fileHash": "sha256-dcc35488432a54f079e72329c8c7011e4fce6aa58577f01e09a1de99d3f36604"
+        "fileHash": "sha256-9391c92cddf92ab01112ec45a9fc193520224c7b30e12e9e48c53145ba847f5c"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
