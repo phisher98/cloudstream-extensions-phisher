@@ -1771,7 +1771,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2690724,
+        "fileSize": 2691679,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1784,7 +1784,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0b1f72469578c66e1788faaaec863ad7f68fbc119c65d6355b004a393c8479f3"
+        "fileHash": "sha256-3b4bedc2e08f4536d3891534f705614b529bcf06f3e75870d4d095970fc77282"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
