@@ -44,6 +44,28 @@
         "fileHash": "sha256-cf8c8aa5ba0d4b9aa1adbcc16c5b550ad066c699456a3b2033996443af3a8a7d"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniDream.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AniDream",
+        "internalName": "AniDream",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "AniDream - Watch Anime Online (Sub/Dub/Dual Audio)",
+        "fileSize": 220021,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://anidream.to/logo/icon-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-636055d90b42f37d5c91d42df091bd6001000d64497e20a934c7fb0b1f4d9e53"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3",
         "status": 1,
         "version": 9,
@@ -1771,7 +1793,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2691679,
+        "fileSize": 2708285,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -1784,7 +1806,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3b4bedc2e08f4536d3891534f705614b529bcf06f3e75870d4d095970fc77282"
+        "fileHash": "sha256-a750a8dd52066d92ce1ecdaeeacc4464287fe6dc2169835505fb1b04c2fcbab8"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
