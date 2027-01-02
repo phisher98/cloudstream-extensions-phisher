@@ -10,6 +10,25 @@ Sync runs on **your own free Firebase Realtime Database**, so your data stays in
 
 ---
 
+## ⚡ Quick start
+
+**Create the database (once)**
+
+1. Open the [Firebase Console](https://console.firebase.google.com/), click **Create a project**, and give it any name.
+2. Go to **Build** → **Realtime Database** → **Create Database**, pick a nearby location, choose **Start in locked mode**, and click **Enable**.
+3. Open the **Rules** tab, replace everything with the rules from [Step 3](#step-3-set-the-security-rules), and click **Publish**.
+4. Open the **Data** tab and copy the database URL at the top.
+
+**Connect your devices**
+
+5. In CloudStream, go to **Settings** → **Extensions** → **Ultima** → **settings icon** → **App Settings Sync** → **Configure App Sync**.
+6. Enter a device name, tap **Generate Key**, paste the URL, and tap **Save**.
+7. On every other device, open the same screen and enter the **same Sync Key and URL** (don't generate a new key).
+
+Need more detail? Follow the full steps below.
+
+---
+
 ## 🔐 Set up your Firebase database
 
 ### Step 1: Create a Firebase project
