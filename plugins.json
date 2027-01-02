@@ -196,14 +196,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
         "status": 1,
-        "version": 21,
+        "version": 22,
         "name": "Animedubhindi",
         "internalName": "Animedubhindi",
         "authors": [
             "Phisher98"
         ],
         "description": "Anime in Multi Lang",
-        "fileSize": 289745,
+        "fileSize": 297650,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -213,7 +213,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animedubhindi.png",
         "apiVersion": 1,
-        "fileHash": "sha256-aa8eaea9ca17fa4bc26c72d72c7349a5a9026721ff091577def8f45c959dbca1"
+        "fileHash": "sha256-b256fa251c00f87aae8dc95377d7a25b592e219df2bbef477debf2bd46460cb4"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
@@ -261,14 +261,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
         "status": 1,
-        "version": 66,
+        "version": 67,
         "name": "AnimePahe",
         "internalName": "AnimePahe",
         "authors": [
             "Cloudburst,Lorem Ipsum,Phisher98"
         ],
         "description": "Animes (SUB/DUB)",
-        "fileSize": 354800,
+        "fileSize": 355251,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -278,7 +278,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animepahe.png",
         "apiVersion": 1,
-        "fileHash": "sha256-bf1facd991dd0d446921a6e67d272f5414323f136c3b995c3477c8e3c843a21b"
+        "fileHash": "sha256-4380ebb06f19629dcbdc1d6bdfb344c11d857a5f4d30c48e4b22bc2d05818ec7"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
